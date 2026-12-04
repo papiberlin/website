@@ -81,7 +81,9 @@ post_class: post-template
         {% endunless %}
         <!-- End Slack CTA -->
 
-        <!-- Prev/Next (within the current locale, see plugins/builders/localized_posts.rb) -->
+        <!-- Prev/Next (within the current locale, see plugins/builders/localized_posts.rb;
+             evergreen pages can hide it with `hide_prevnext: true`) -->
+        {% if page.hide_prevnext != true %}
         <div class="row PageNavigation mt-4 prevnextlinks">
             {% if page.previous_in_locale %}
             <div class="col-md-6 rightborder pl-0">
@@ -94,10 +96,11 @@ post_class: post-template
             </div>
             {% endif %}
         </div>
+        {% endif %}
         <!-- End Prev/Next -->
 
-        <!-- Author Box -->
-        {% if page.author %}
+        <!-- Author Box (evergreen pages can hide it with `hide_author: true`) -->
+        {% if page.author and page.hide_author != true %}
         <div class="row post-top-meta">
             <div class="col-md-2 post-author-thumb">
                 <img class="author-thumb" src="/assets/images/{{ author.image }}" alt="{{ author.display_name }}"
