@@ -347,7 +347,7 @@ h2.card-title {
   font-size: 2.75rem;
 }
 
-/* Compact cards on phones (resources pages): the icon moves into a narrow
+/* Compact cards on phones (opt-in via .tile-grid--compact): the icon moves into a narrow
    strip on the left instead of a big band on top, with less padding and
    slightly smaller text, so more cards fit on the screen. */
 @media (max-width: 575px) {

@@ -16,7 +16,7 @@ permalink: /:locale/about/
   <h2><span>What matters to us</span></h2>
 </div>
 
-<div class="tile-grid">
+<div class="tile-grid tile-grid--compact">
   <div class="tile-card">
     <div class="tile-card-icon"><i class="fa fa-balance-scale" aria-hidden="true"></i></div>
     <div class="tile-card-body">
@@ -58,7 +58,7 @@ permalink: /:locale/about/
   <h2><span>Join us</span></h2>
 </div>
 
-<div class="tile-grid tile-grid--wide">
+<div class="tile-grid tile-grid--wide tile-grid--compact">
   <div class="tile-card tile-card--wide">
     <div class="tile-card-icon"><i class="fa fa-slack" aria-hidden="true"></i></div>
     <div class="tile-card-body">
