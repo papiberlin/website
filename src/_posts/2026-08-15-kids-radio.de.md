@@ -37,7 +37,9 @@ Musik übertragen wird.
 
 Die Maus ist nicht nur **die** Sendung für Kinder, mit dem
 [MausRadio](https://www.wdrmaus.de/hoeren/dab-maus-radio.php5) gibt es auch
-einen eigenen Radiosender. Und dank DAB auch ziemlich überall verfügbar.
+einen eigenen Radiosender. Und dank DAB auch ziemlich überall verfügbar. Die
+Maus gibt es übrigens auch auf YouTube, zusammen mit anderen
+[tollen YouTube-Kanälen für Kinder](/pages/youtube-channels/).
 
 ## TOGGO Radio
 

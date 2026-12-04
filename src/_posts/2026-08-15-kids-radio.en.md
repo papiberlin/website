@@ -34,7 +34,9 @@ only audio is transmitted.
 
 Die Maus isn't just **the** show for children, it also has its own radio
 station, [MausRadio](https://www.wdrmaus.de/hoeren/dab-maus-radio.php5). And
-thanks to DAB it's available pretty much everywhere.
+thanks to DAB it's available pretty much everywhere. You can also find Die Maus
+on YouTube, along with other
+[great YouTube channels for kids](/en/pages/youtube-channels/).
 
 ## TOGGO Radio
 
