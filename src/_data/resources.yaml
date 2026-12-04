@@ -1047,3 +1047,12 @@
   age: 6-10
   url: https://schulvorlagen.de/index.html
   lang: ["de"]
+
+- title_de: Magisches Mikro
+  title_en: Magisches Mikro
+  categories: ["podcast-kids"]
+  description_de: "Der Zeithüpf-Podcast von MDR Tweens: Hannah, Leo und Julika reisen mit ihrem magischen Mikrofon in die Vergangenheit und treffen Entdeckerinnen, Erfinder, Künstlerinnen und mutige Menschen wie Rosa Parks, Astrid Lindgren oder Dian Fossey."
+  description_en: "The time-hopping podcast by MDR Tweens: Hannah, Leo and Julika travel into the past with their magic microphone and meet explorers, inventors, artists and brave people like Rosa Parks, Astrid Lindgren or Dian Fossey."
+  age: 8-13
+  url: https://www.mdr.de/tweens/podcast/magisches-mikro/magisches-mikro-der-powerfrauen-podcast-100.html
+  lang: ["de"]
