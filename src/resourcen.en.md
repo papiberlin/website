@@ -6,7 +6,7 @@ permalink: /:locale/resourcen/
 description: Welcome to our parenting resources. Here we collect links to websites that we think are helpful.
 ---
 Welcome to our parenting resources. Here we collect links to websites that we think are helpful.
-So far we collected {{ site.data.resources | size }}. If you know of a website that is missing here, please write to us [via our contact form](/en/contact/) or join [our Slack chat](/en/pages/slack/).
+So far we collected {{ site.data.resources | size }}. If you know of a website that is missing here, please [send us an email](/en/contact/) or join [our Slack chat](/en/pages/slack/).
 
 ### Categories
 

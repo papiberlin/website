@@ -43,8 +43,8 @@ de:
     language: Sprache
     languages: Sprachen
     missing_link: >-
-      Wenn du eine Webseite kennst, die hier fehlt, dann schreib uns doch [über unser
-      Kontaktformular](/contact/).
+      Wenn du eine Webseite kennst, die hier fehlt, dann [schreib uns
+      doch](/contact/) im Slack-Chat oder per E-Mail.
   slack_cta:
     text: "Wir haben einen Slack-Chat für Väter*. Komm gerne dazu."
     button: "Unserem Slack beitreten"

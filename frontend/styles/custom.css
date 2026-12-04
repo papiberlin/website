@@ -62,3 +62,107 @@ h2.card-title {
     color: #111;
   }
 }
+
+/* Bootstrap's default heading sizes (h2 2rem, h3 1.75rem, …) are nearly as big
+   as the post title, so tone them down inside blog posts. */
+.layout-post .article-post {
+  & h2 {
+    font-size: 1.5rem;
+  }
+
+  & h3 {
+    font-size: 1.25rem;
+  }
+
+  & h4 {
+    font-size: 1.1rem;
+  }
+}
+
+.featured-image {
+  border-radius: 4px;
+}
+
+/* Small logo/avatar next to a list entry in a post, e.g. a YouTube channel.
+   Tag the image paragraph with `{: .channel-logo}` in markdown. On narrow
+   screens the logo sits above the text, on wider ones the text flows next to
+   it. */
+.article-post .channel-logo img {
+  width: 120px;
+  height: auto;
+  border-radius: 4px;
+}
+
+@media (min-width: 576px) {
+  .article-post .channel-logo {
+    float: left;
+    margin: 0.3rem 1.5rem 2rem 0;
+  }
+
+  .article-post .channel-logo img {
+    margin-bottom: 0;
+  }
+
+  /* Start every entry below the previous logo, even if its text is short. */
+  .article-post :has(+ .channel-logo) {
+    clear: both;
+  }
+}
+
+/* Contact page: one block per contact option (Slack, email) with a big yellow
+   icon tile, in the same yellow/shadow style as the Slack CTA. */
+.contact-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.contact-option {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 6px 10px 0 rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+
+  & h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  & p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.25rem;
+  }
+
+  & a.btn,
+  & a.btn:hover {
+    color: #fff;
+  }
+}
+
+.contact-option-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 140px;
+  background: #fff100;
+  color: #111;
+  font-size: 4.5rem;
+}
+
+.contact-option-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.5rem;
+
+  /* Keep both buttons on the same baseline, even if the texts differ. */
+  & .btn {
+    margin-top: auto;
+    align-self: flex-start;
+  }
+}
