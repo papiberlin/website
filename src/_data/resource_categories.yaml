@@ -73,9 +73,9 @@
 - id: berlin
   icon: fa-map-marker
   title_de: Berlin
-  description_de: Alles was nicht in andere Kategorien passt aber Berlin betrifft.
+  description_de: "Alle Ressourcen mit Berlin-Bezug an einem Ort: Orte, Angebote, Apps und Infos speziell für Familien in Berlin."
   title_en: Berlin
-  description_en: Everything that doesn't fit into other categories but concerns Berlin.
+  description_en: "All Berlin-related resources in one place: places, services, apps and info specifically for families in Berlin."
 - id: school
   icon: fa-pencil
   title_de: Schule

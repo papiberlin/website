@@ -1,6 +1,6 @@
 - title_de: Entdeckum - das Labor für Kinder
   title_en: Entdeckum - The Laboratory for Children
-  categories: ["birthdays"]
+  categories: ["birthdays", "berlin"]
   url: https://www.entdeckum-kinderlabor.com/forscher-geburtstagspartys/
   description_de: Das Entdeckum bietet neben Experimentierkursen für Kinder auch ForscherInnen-Geburtstagsparties an.
   description_en: Entdeckum offers not only experimentation courses for children but also researcher-themed birthday parties.
@@ -8,7 +8,7 @@
 
 - title_de: Bambooland - Berlins coolstes Family Fun Center
   title_en: Bambooland - Berlin's Coolest Family Fun Center
-  categories: ["birthdays"]
+  categories: ["birthdays", "berlin"]
   url: https://www.bambooland.de/geburtstage/partypakete
   description_de: Im Bambooland Geburtstag feiern heißt Spiel, Spaß & Bewegung für die ganze Familie.
   description_en: Bambooland is a popular destination for birthday parties because of its accessibility and casual approach.
@@ -16,7 +16,7 @@
 
 - title_de: Partylicious - Celebrate in Style
   title_en: Partylicious - Celebrate in Style
-  categories: ["birthdays"]
+  categories: ["birthdays", "berlin"]
   url: https://www.partylicious-berlin.com/services-7
   description_de: Partylicious hat für jedes Alter zauberhafte Mottoparties im Angebot.
   description_en: Partylicious offers full service private birthday parties for all ages with a variety of themes.
@@ -24,7 +24,7 @@
 
 - title_de: MyJump - Kindergeburtstag im Trampolinpark
   title_en: MyJump - Birthday party in the trampoline park
-  categories: ["birthdays"]
+  categories: ["birthdays", "berlin"]
   url: https://myjump.de/Myjump-berlin-mitte/kindergeburtstag-im-trampolinpark-myjump
   description_de: In unserem MYJUMP Trampolinpark warten viele unterschiedliche Trampoline am Boden und an den Wänden auf euch und garantieren eine unvergessliche Geburtstagsfeier!
   description_en: MyJump offers birthday parties with a separate space, food and drinks and access to all its trampolines.
@@ -32,8 +32,8 @@
 
 - title_de: Hurricane Factory - Erlebe das Gefühl des Fliegens
   title_en: Hurricane Factory - Indoor Skydiving
-  categories: ["birthdays"]
-  url: https://myjump.de/Myjump-berlin-mitte/kindergeburtstag-im-trampolinpark-myjump
+  categories: ["birthdays", "berlin"]
+  url: https://hurricanefactory.com/berlin/
   description_de: Das total coole Birthday Event bis zu 10 Kinder.
   description_en: Hurricane Factory lets up to 10 kids eat, celebrate and do a full run through the sky diving facility.
   age: 5-12
@@ -328,7 +328,7 @@
   title_en: Buchbox Berlin
   description_en: A bookstore in Berlin with a diverse selection of books and multiple locations.
   url: https://buchboxberlin.de/
-  categories: ["reading"]
+  categories: ["reading", "berlin"]
   lang: ["de"]
 
 - title_de: Krumulus
@@ -336,7 +336,7 @@
   title_en: Krumulus
   description_en: The best children's bookshop in Berlin.
   url: https://www.krumulus.com/
-  categories: ["reading"]
+  categories: ["reading", "berlin"]
   lang: ["de"]
 
 - title_de: Polylino
@@ -353,7 +353,7 @@
   title_en: Langer Blomqvist
   description_en: An antiquarian bookstore in Berlin with an extensive collection of discounted books.
   url: https://www.langer-blomqvist.de/
-  categories: ["reading"]
+  categories: ["reading", "berlin"]
   lang: ["de"]
 
 - title_de: Reprodukt Kindercomics
@@ -370,7 +370,7 @@
   title_en: VÖBB - Berlin Public Library Network
   description_en: The network of public libraries in Berlin, providing comprehensive access to a variety of media. If you have children, it's highly recommended to have a library card.
   url: https://www.voebb.de/
-  categories: ["reading"]
+  categories: ["reading", "berlin"]
   lang: ["de", "en", "fr", "es"]
 
 - title_de: Milchsalon
@@ -379,7 +379,7 @@
   description_en: Good children's music. For everyone. Audible. Danceable. Wonderful. Milchsalon is a refreshingly different concert series since 2011, encouraging children to make music, dance, and have a great time.
   url: https://milchsalon.de/
   age: 4-
-  categories: ["events"]
+  categories: ["events", "berlin"]
   lang: ["de"]
 
 - title_de: Jugendkulturservice Shop
@@ -388,7 +388,7 @@
   description_en: The online shop of the Youth Culture Service, offering many discounted tickets for events in Berlin.
   url: https://shop.jugendkulturservice.de/
   age: 2-
-  categories: ["events"]
+  categories: ["events", "berlin"]
 
 - title_de: Babykonzert
   description_de: Diese Konzertreihe bietet Babys und ihren Eltern einen Event, bei dem sie Kultur gemeinsam und ganz entspannt genießen können.
@@ -396,7 +396,7 @@
   description_en: This concert series offers babies and their parents an event where they can enjoy culture together in a relaxed manner.
   age: 0-3
   url: https://babykonzert.de/
-  categories: ["events"]
+  categories: ["events", "berlin"]
 
 - title_de: Kindaling
   description_de: Kindaling ist ein Online Freizeit-Guide für Eltern in Berlin und hilft dabei, das richtige Angebot zu finden – egal, ob Schwangerschaftsyoga und Geburtsvorbereitung, Kindersport, Eltern-Kind-Gruppen, Kreativ-Kurse, Musikunterricht oder Feriencamps.
@@ -404,7 +404,7 @@
   description_en: Kindaling is an online leisure guide for parents in Berlin, helping to find the right activities – whether it's pregnancy yoga and childbirth preparation, children's sports, parent-child groups, creative courses, music lessons, or holiday camps.
   age: 0-
   url: https://www.kindaling.de/
-  categories: ["events"]
+  categories: ["events", "berlin"]
   pinned: ["events"]
   lang: ["de"]
 
@@ -414,7 +414,7 @@
   description_en: The page from Himbeer-Magazin with a great event calendar and blog articles.
   url: https://berlinmitkind.de/
   age: 0-
-  categories: ["events"]
+  categories: ["events", "berlin"]
   pinned: ["events"]
   lang: ["de"]
 
@@ -431,7 +431,7 @@
   title_en: Baby Berlin iOS
   description_en: Keep all appointments, deadlines, applications, office visits, and to-dos during pregnancy and after childbirth stress-free in sight.
   url: https://apps.apple.com/de/app/baby-berlin/id6472043925
-  categories: ["apps"]
+  categories: ["apps", "berlin"]
   lang: ["de", "en"]
 
 - title_de: Baby Berlin Android
@@ -439,7 +439,7 @@
   title_en: Baby Berlin Android
   description_en: Keep all appointments, deadlines, applications, office visits, and to-dos during pregnancy and after childbirth stress-free in sight.
   url: https://play.google.com/store/apps/details?id=de.gesundheitbb.baby
-  categories: ["apps"]
+  categories: ["apps", "berlin"]
   lang: ["de", "en"]
 
 - title_de: Embryotox
@@ -455,7 +455,7 @@
   title_en: Kita-Navigator Berlin
   description_en: An online platform for searching and registering for daycare centers (Kitas) in Berlin.
   url: https://kita-navigator.berlin.de/
-  categories: ["apps"]
+  categories: ["apps", "berlin"]
   lang: ["de"]
 
 - title_de: Contraction Timer iOS
@@ -670,7 +670,7 @@
   title_en: Das klingende Museum
   description_de: Schlichtweg der Hit ist ein Kindergeburtstag mit dem Klingenden Museum.
   description_en: A children's birthday party with the Klingendes Museum is simply a hit.
-  categories: ["birthdays"]
+  categories: ["birthdays", "berlin"]
   url: https://www.klingendes-museum-berlin.de/
   age: 4-12
 
@@ -873,7 +873,7 @@
   description_en: Lots of great tips for events in and around Berlin, also as an email newsletter
   url: https://www.berlin.de/kultur-und-tickets/tipps/kinder/wochenende/
   age: 0-
-  categories: ["events"]
+  categories: ["events", "berlin"]
   pinned: ["events"]
   lang: ["de"]
 
@@ -883,7 +883,7 @@
   url: https://www.kinderkulturmonat.de/
   description_en: Every October the KinderkulturMonat offers lots of great free workshops/events for children. Booking starts in September, but be quick, unfortunately tickets go fast.
   age: 4-12
-  categories: ["events"]
+  categories: ["events", "berlin"]
   lang: ["de"]
 
 - title_de: Spielplatztreff.de
@@ -919,7 +919,7 @@
   title_en: Ranzenfee, the store for school backpacks in Berlin
   description_en: Ranzenfee is the store where it feels like almost all Berliners buy their school backpacks
   url: https://ranzenfee-koffertroll.de/
-  categories: ["school"]
+  categories: ["school", "berlin"]
 
 - title_de: Lern-Resourcen
   description_de: Hier gibt es noch viele Links zum Thema Lernen
@@ -933,7 +933,7 @@
   title_en: Der Kundschafter
   description_en: A small school backpack workshop in Prenzlauer Berg. For everyone who likes slightly more individual backpacks.
   url: https://derkundschafter.de/
-  categories: ["school"]
+  categories: ["school", "berlin"]
 
 - title_de: Spieleratgeber NRW
   description_de: Ein pädagogischer Ratgeber zu digitalen Spielen mit Bewertungen und Altersempfehlungen.
