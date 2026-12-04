@@ -734,6 +734,15 @@
   lang: ["de", "en"]
   categories: ["berlin"]
 
+- title_de: Berliner Weihnachtsmärkte (Karte & Kalender)
+  description_de: Alle Berliner Weihnachtsmärkte auf einen Blick, mit Karte und Kalender. So findet ihr schnell einen Markt in eurer Nähe.
+  title_en: Berlin Christmas Markets (Map & Calendar)
+  description_en: Every Christmas market in Berlin at a glance, with a map and a calendar. A quick way to find one near you.
+  url: https://charles.pizza/berlin-xmas/
+  lang: ["de", "en"]
+  categories: ["berlin"]
+  pinned: ["berlin"]
+
 - title_de: Spielplatzguide Friedrichshain
   description_de: Eine Übersicht aller Spielplätze in Friedrichshain
   title_en: Playground Guide Friedrichshain
