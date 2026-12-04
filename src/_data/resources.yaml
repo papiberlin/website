@@ -1072,3 +1072,11 @@
   age: 8-13
   url: https://www.mdr.de/tweens/podcast/magisches-mikro/magisches-mikro-der-powerfrauen-podcast-100.html
   lang: ["de"]
+
+- title_de: Modulor
+  title_en: Modulor
+  categories: ["crafting", "berlin"]
+  description_de: Riesiges Fachgeschäft für Bastel-, Kunst- und Modellbaumaterial am Moritzplatz. Von Papier und Farben bis zu Holz, Kunststoff und Werkzeug findet man hier fast alles, auch im Onlineshop.
+  description_en: Huge store for craft, art and model-making supplies at Moritzplatz. From paper and paint to wood, plastics and tools, you'll find almost everything here, also in their online shop.
+  url: https://www.modulor.de/
+  lang: ["de", "en"]
