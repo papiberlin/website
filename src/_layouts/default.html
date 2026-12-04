@@ -253,26 +253,12 @@
     ================================================== -->
       <div class="beforefooter">
         <div class="container">
-          <div class="row justify-content-center">
-            <div class="col-md-8">
+          <div class="row">
+            <div class="col-12">
               <h3>{{ "footer.headline" | t }}</h3>
               <p>{{ "footer.text" | t }}</p>
               <a class="btn btn-primary btn-lg" href="{{ "/about/" | in_locale | relative_url }}"
                 >{{ "footer.link" | t }}</a
-              >
-            </div>
-            <div class="col-md-4 text-right footersocial">
-              <h5>{{ "footer.find_us" | t }}</h5>
-              <a
-                href="{{ "/pages/slack/" | in_locale | relative_url }}"
-                aria-label="{{ "footer.slack_label" | t }}"
-                ><i class="fa fa-slack"></i> Slack</a
-              >
-              <a
-                target="_blank"
-                href="{{ site.metadata.github }}"
-                aria-label="{{ "footer.github_label" | t }}"
-                ><i class="fa fa-github"></i> GitHub</a
               >
             </div>
           </div>

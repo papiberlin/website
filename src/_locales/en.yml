@@ -19,12 +19,9 @@ en:
     headline: Active father*hood beyond gender stereotypes
     text: We are a group of fathers* and are happy to welcome anyone who wants to join us.
     link: More about us
-    find_us: "You can find us here:"
     languages: Languages
     fathers: Fathers*?
     fathers_text: Inclusion is important to us. Everyone with a father role is welcome.
-    slack_label: Our Slack channel
-    github_label: Our GitHub page
   posts:
     all: All blogposts
     newer: Newer
