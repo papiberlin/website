@@ -52,6 +52,26 @@ Diese Daten sind nicht bestimmten Personen zuordenbar. Eine Zusammenführung die
 wird nicht vorgenommen. Wir behalten uns vor, diese Daten nachträglich zu prüfen, wenn uns konkrete Anhaltspunkte
 für eine rechtswidrige Nutzung bekannt werden.
 
+## Webanalyse mit Plausible Analytics
+
+Wir nutzen Plausible Analytics, um zu verstehen, welche Seiten wie oft besucht werden. Anbieter ist die Plausible
+Insights OÜ, Västriku tn 2, 50403 Tartu, Estland. Die Daten werden ausschließlich in der EU verarbeitet und
+gespeichert.
+
+Plausible setzt keine Cookies und speichert nichts auf Ihrem Endgerät. Bei jedem Seitenaufruf werden die
+aufgerufene Seite, die verweisende Seite (Referrer), Browser, Betriebssystem und Gerätetyp sowie das ungefähre Land,
+die Region und die Stadt erfasst. Ihre IP-Adresse und die Kennung Ihres Browsers (User-Agent) werden nur verwendet, um
+daraus eine anonyme Kennung zu berechnen, die jeden Tag neu erzeugt wird. Die IP-Adresse und der User-Agent selbst
+werden nicht gespeichert. Ein Wiedererkennen über mehrere Tage, Geräte oder Webseiten hinweg ist dadurch nicht
+möglich. Wir sehen nur zusammengefasste Statistiken.
+
+Das Skript und die Daten werden über einen eigenen Server unter ping.tasche.me an Plausible weitergeleitet. Dieser
+Server speichert keine Zugriffsprotokolle.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt darin, die Nutzung unserer Webseite
+zu verstehen und sie zu verbessern. Mehr Informationen finden Sie in der
+<a href="https://plausible.io/data-policy">Datenschutzerklärung von Plausible</a>.
+
 ##  SSL-Verschlüsselung
 
 Diese Seite nutzt aus Gründen der Sicherheit und zum Schutz der Übertragung vertraulicher Inhalte, wie zum Beispiel
