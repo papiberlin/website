@@ -111,7 +111,7 @@ Beim NDR gibt es einen Artikel [wie man am besten von zuhause lernt](https://www
 Es gibt viele Angebote, um Programmieren zu lernen, hier nur ein kleiner Auszug:
 
 * [Scratch](https://scratch.mit.edu/)
-* [Hopscotch](https://www.gethopscotch.com/)
+* [OctoStudio](https://octostudio.org/)
 * [Kodable](https://www.kodable.com/)
 
 Habt Ihr noch mehr? Dann [her damit](/contact).

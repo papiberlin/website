@@ -113,7 +113,7 @@ NDR has an article on [how learning from home works best](https://www.ndr.de/rat
 There are many offers for learning how to program, here just a small selection:
 
 * [Scratch](https://scratch.mit.edu/)
-* [Hopscotch](https://www.gethopscotch.com/)
+* [OctoStudio](https://octostudio.org/)
 * [Kodable](https://www.kodable.com/)
 
 Do you have more? Then [send them over](/en/contact/).

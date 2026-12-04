@@ -190,6 +190,7 @@
   url: https://www.commonsensemedia.org/
   age: 2-18
   categories: ["media"]
+  pinned: ["media"]
   lang: ["en"]
 
 - title_de: Family Gaming Database
@@ -562,14 +563,14 @@
   age: 5-7
   lang: ["de", "en", "fr", "es"]
 
-- title_de: Hopscotch
-  description_de: Eine kreative Plattform für Kinder, um interaktive Spiele, Animationen und mehr zu programmieren und zu teilen.
-  title_en: Hopscotch
-  description_en: A creative platform for children to program and share interactive games, animations, and more.
-  url: https://www.gethopscotch.com/
+- title_de: OctoStudio
+  description_de: Kostenlose Programmier-App fürs Handy und Tablet von den Machern von Scratch am MIT Media Lab. Kinder erstellen Animationen und Spiele mit Code-Blöcken und nutzen dabei Kamera, Sounds und Bewegungen wie Schütteln und Kippen.
+  title_en: OctoStudio
+  description_en: Free mobile coding app for phones and tablets by the creators of Scratch at the MIT Media Lab. Kids create animations and games with code blocks, using the camera, sounds and motions like shaking and tilting.
+  url: https://octostudio.org/
   categories: ["learning"]
-  age: 8-14
-  lang: ["en", "es"]
+  age: 7-
+  lang: ["de", "en", "fr", "es"]
 
 - title_de: Kodable
   description_de: Eine Programmierplattform für Kinder, die spielerisches Lernen und die Grundlagen des Programmieren fördert.
@@ -629,6 +630,7 @@
   description_en: "Exciting adventures in and around Figarino's bicycle shop: the neighbour Mrs Sparbrod is a nuisance, the tomcat Long John is being cheeky again and the phone never stops ringing. The radio play podcast by MDR Tweens."
   url: https://www.mdr.de/tweens/podcast/figarino
   categories: ["podcast-kids"]
+  pinned: ["podcast-kids"]
   age: 5-10
   lang: ["de"]
 
