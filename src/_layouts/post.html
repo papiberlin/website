@@ -13,7 +13,16 @@ post_class: post-template
     {% assign author = site.data.authors[page.author] %}
 
     <div class="col-md-8">
+        <!-- Back to the start page. frontend/javascript/back_link.js sends
+             readers back to the exact page of the post list they came from
+             (e.g. /page2/). -->
+        {% if page.collection.label == "posts" %}
+        <a class="back-link" data-back-to-list href="{{ "/" | in_locale | relative_url }}">{{ "posts.back_to_start" | t }}</a>
+        {% endif %}
+
         <div class="mainheading">
+            <!-- Post Title -->
+            <h1 class="posttitle">{{ page.title }}</h1>
 
             <!-- Post Categories -->
             {% if page.categories %}
@@ -31,8 +40,17 @@ post_class: post-template
             {% endif %}
             <!-- End Categories -->
 
-            <!-- Post Title -->
-            <h1 class="posttitle">{{ page.title }}</h1>
+            <!-- Post Date (standalone pages using this layout have no date) -->
+            {% if page.collection.label == "posts" %}
+            <p class="post-meta-date">
+                <time class="post-date"
+                    datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | l: "long", site.locale }}</time>
+                {% if page.last_modified_at %}
+                ({{ "posts.updated" | t }}: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}"
+                    itemprop="dateModified">{{ page.last_modified_at | l: "long", site.locale }}</time>)
+                {% endif %}
+            </p>
+            {% endif %}
 
         </div>
 
@@ -54,20 +72,6 @@ post_class: post-template
             {{ content }}
             <div class="clearfix"></div>
         </div>
-
-        <!-- Post Date (standalone pages using this layout have no date) -->
-        {% if page.collection.label == "posts" %}
-        <p>
-            <small>
-                <span class="post-date"><time class="post-date"
-                        datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | date_to_string }}</time></span>
-                {% if page.last_modified_at %}
-                ({{ "posts.updated" | t }}: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}"
-                    itemprop="dateModified">{{ page.last_modified_at | date: "%b %-d, %Y" }}</time>)
-                {% endif %}
-            </small>
-        </p>
-        {% endif %}
 
         <!-- Slack CTA -->
         {% unless page.relative_url contains '/pages/slack' %}

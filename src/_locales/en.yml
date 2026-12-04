@@ -35,6 +35,7 @@ en:
     page_of: of
     read_story: Read story
     updated: Updated
+    back_to_start: Back to start
   archive:
     category: Category
   resources:
@@ -70,3 +71,12 @@ en:
     uk: Ukrainian
     ar: Arabic
     pl: Polish
+  date:
+    month_names: [~, January, February, March, April, May, June, July, August, September, October, November, December]
+    abbr_month_names: [~, Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+    day_names: [Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday]
+    abbr_day_names: [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
+  time:
+    formats:
+      # e.g. "August 15, 2026"
+      long: "%B %-d, %Y"

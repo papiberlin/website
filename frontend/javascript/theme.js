@@ -59,9 +59,13 @@ if (header) {
 
 // Paginated pages drop a marker where the post list starts, so readers landing
 // on page 2 and beyond skip the intro they have already seen.
+// Not when coming back via the browser history (e.g. the "back to start" link
+// on a post), so the browser can restore the previous scroll position.
 const jumpTarget = document.querySelector("#jumptopageof")
+const navigation = performance.getEntriesByType("navigation")[0]
+const isBackForward = navigation && navigation.type === "back_forward"
 
-if (jumpTarget) {
+if (jumpTarget && !isBackForward) {
   window.scrollTo({
     top: jumpTarget.getBoundingClientRect().top + window.scrollY,
     behavior: "smooth",

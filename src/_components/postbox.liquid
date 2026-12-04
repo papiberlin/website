@@ -24,7 +24,7 @@
                         <span class="post-name"><a target="_blank"
                                 href="{{ author.web }}">{{ author.display_name }}</a></span><br />
                         {% endif %}
-                        <span class="post-date">{{ post.date | date_to_string }}</span>
+                        <span class="post-date">{{ post.date | l: "long", site.locale }}</span>
                     </span>
                     <span class="post-read-more"><a href="{{ post.relative_url }}" title="{{ "posts.read_story" | t }}"><i
                                 class="fa fa-link"></i></a></span>

@@ -452,6 +452,25 @@ h2.card-title {
   background: none;
 }
 
+/* Post header: back link, some space, title, categories, date, image. */
+.layout-post .back-link {
+  margin-bottom: 2rem;
+}
+
+.mainheading .posttitle {
+  margin-bottom: 0.75rem;
+}
+
+.mainheading ul.tags {
+  margin-bottom: 0.5rem;
+}
+
+.post-meta-date {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
 /* No animations for people who asked their system for less motion: no card
    lift, and the yellow link line switches to the filled state instantly.
    Keep this block at the end of the file so it wins over the rules above. */
