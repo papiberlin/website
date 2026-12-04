@@ -256,6 +256,43 @@ h2.card-title {
   font-size: 2.75rem;
 }
 
+/* Compact cards on phones (resources pages): the icon moves into a narrow
+   strip on the left instead of a big band on top, with less padding and
+   slightly smaller text, so more cards fit on the screen. */
+@media (max-width: 575px) {
+  /* Always one card per row here: with the icon on the left, two cards side
+     by side are too narrow (the grid would still fit two from ~500px). */
+  .tile-grid--compact {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .tile-grid--compact .tile-card {
+    flex-direction: row;
+  }
+
+  .tile-grid--compact .tile-card-icon {
+    flex-basis: 64px;
+    font-size: 1.75rem;
+  }
+
+  .tile-grid--compact .tile-card-body {
+    padding: 1rem 1.25rem;
+  }
+
+  .tile-grid--compact .tile-card h2,
+  .tile-grid--compact .tile-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .tile-grid--compact .tile-card p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+  }
+}
+
 .article-post a.tile-card--link,
 .article-post a.tile-card--link:hover,
 .article-post a.tile-card--link:focus-visible {

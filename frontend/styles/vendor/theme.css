@@ -500,7 +500,8 @@ figure .featured-image {
 .card {
   border-radius: 4px;
   margin-bottom: 30px;
-  box-shadow: 0 0px 1px 0 rgba(0, 0, 0, 0.14);
+  /* A crisp 1px outline; the old blurred 0.14 shadow was barely visible. */
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
   border: 0;
 }
 .card .img-thumb {
@@ -919,10 +920,15 @@ iframe {
   }
 }
 
+/* Always as wide as the card (which changes with the screen width), cropped
+   to the same 350:200 shape. */
 .img-postbox {
-  width: 350px;
-  height: 200px;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 350 / 200;
   object-fit: cover;
+  border-radius: 4px 4px 0 0;
 }
 
 .form-hidden {

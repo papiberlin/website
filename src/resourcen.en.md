@@ -14,7 +14,7 @@ description: Welcome to our parenting resources. Here we collect links to websit
 
 {% assign sortedItems = site.data.resource_categories | sort_natural: "title_en" %}
 
-<div class="tile-grid tile-grid--categories">
+<div class="tile-grid tile-grid--categories tile-grid--compact">
 {% for category in sortedItems %}
   {% assign link_count = 0 %}
   {% for resource in site.data.resources %}
