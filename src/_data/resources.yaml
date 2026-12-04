@@ -243,6 +243,7 @@
   description_en: Wishlephant is not only a fantastic wishlist website but also has a vast number of product recommendations. The blog is also worth a visit.
   url: https://wishlephant.com/gift-ideas
   categories: ["shopping-advice"]
+  pinned: ["shopping-advice"]
   lang: ["de", "en"]
 
 - title_de: Dreißig Minuten, dann ist aber Schluss!
@@ -277,6 +278,7 @@
   description_en: Wishlephant is not only a fantastic wishlist website but also has a vast number of board game recommendations.
   url: https://wishlephant.com/gift-ideas#spiele
   categories: ["boardgames"]
+  pinned: ["boardgames"]
   lang: ["de"]
 
 - title_de: Alba - A Wildlife Adventure
@@ -470,6 +472,7 @@
   description_en: Information for people who want to start living in Berlin.
   url: https://allaboutberlin.com/
   categories: ["berlin"]
+  pinned: ["berlin"]
   lang: ["en"]
 
 - title_de: Kleine Prints
@@ -583,6 +586,7 @@
   description_en: "With wishlists of your children, you can save yourself a lot of stress around birthdays and celebrations. No duplicate gifts, no long chats about what could be gifted."
   url: https://wishlephant.com/
   categories: ["apps", "birthdays"]
+  pinned: ["apps", "birthdays"]
   lang: ["de", "en"]
 
 - title_de: Mental Load Test
@@ -719,6 +723,7 @@
   description_en: Wishlephant  has tons of nice lists with great book recommendations for all ages.
   url: https://wishlephant.com/gift-ideas#b%C3%BCcher
   categories: ["reading"]
+  pinned: ["reading"]
   lang: ["de"]
 
 - title_de: Weihnachtsmärkte Berlin
@@ -896,6 +901,7 @@
   description_en: Lots of ideas for presents in the school cone
   url: https://wishlephant.com/wishlists/b65082f9-8e86-475e-936d-9edd02b74e7a
   categories: ["school"]
+  pinned: ["school"]
   lang: ["de"]
   age: 6
 
