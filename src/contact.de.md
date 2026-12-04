@@ -19,7 +19,7 @@ passt.
         In unserem Slack-Chat tauschen sich viele Eltern aus Berlin aus. Hier
         bekommst du meistens am schnellsten eine Antwort.
       </p>
-      <a class="btn btn-primary" href="https://join.slack.com/t/dadaberlin/shared_invite/zt-1skuexk5x-OUzSHVwxWWayPUHYjNfiAA">Slack beitreten</a>
+      <a class="btn btn-primary" href="/pages/slack/">Slack beitreten</a>
     </div>
   </div>
 

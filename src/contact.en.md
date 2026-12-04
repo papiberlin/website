@@ -18,7 +18,7 @@ hello: we are happy to hear from you. Just pick whichever way suits you best.
         Lots of parents from Berlin chat in our Slack. This is usually the
         fastest way to get an answer.
       </p>
-      <a class="btn btn-primary" href="https://join.slack.com/t/dadaberlin/shared_invite/zt-1skuexk5x-OUzSHVwxWWayPUHYjNfiAA">Join our Slack</a>
+      <a class="btn btn-primary" href="/en/pages/slack/">Join our Slack</a>
     </div>
   </div>
 

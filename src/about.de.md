@@ -65,7 +65,7 @@ permalink: /:locale/about/
     <div class="tile-card-body">
       <h3>Unser Slack-Chat</h3>
       <p>Wir haben einen sehr aktiven Slack-Chat, in dem wir uns austauschen. Komm gerne dazu!</p>
-      <a class="btn btn-primary" href="https://join.slack.com/t/dadaberlin/shared_invite/zt-1skuexk5x-OUzSHVwxWWayPUHYjNfiAA">Slack beitreten</a>
+      <a class="btn btn-primary" href="/pages/slack/">Slack beitreten</a>
     </div>
   </div>
 

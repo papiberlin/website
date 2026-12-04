@@ -40,8 +40,9 @@ post_class: post-template
             {% endif %}
             <!-- End Categories -->
 
-            <!-- Post Date (standalone pages using this layout have no date) -->
-            {% if page.collection.label == "posts" %}
+            <!-- Post Date (standalone pages using this layout have no date;
+                 evergreen posts can hide it with `hide_date: true`) -->
+            {% if page.collection.label == "posts" and page.hide_date != true %}
             <p class="post-meta-date">
                 <time class="post-date"
                     datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | l: "long", site.locale }}</time>
@@ -54,8 +55,9 @@ post_class: post-template
 
         </div>
 
-        <!-- Post Featured Image -->
-        {% if page.image %}
+        <!-- Post Featured Image (`hide_image: true` keeps the image for
+             social previews and post cards, but hides it here) -->
+        {% if page.image and page.hide_image != true %}
         <figure class="">
             <img class="featured-image img-fluid" src="{{ page.image }}"
                 alt="{{ page.image_description }}" decoding="async" fetchpriority="high" />

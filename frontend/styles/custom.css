@@ -63,6 +63,96 @@ h2.card-title {
   }
 }
 
+/* Bigger closing CTA at the end of a page (Slack page). The extra classes
+   beat the toned-down post heading sizes below. */
+.article-post .slack-cta.slack-cta--large {
+  margin: 3rem 0 1rem;
+  padding: 2rem;
+  text-align: center;
+
+  & h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 0.25rem;
+  }
+
+  & p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  & .slack-cta-note {
+    margin: 1.5rem 0 0;
+    font-size: 0.9rem;
+    font-weight: 400;
+  }
+
+  & .btn,
+  & .btn:hover {
+    color: #fff;
+  }
+}
+
+.btn .fa {
+  margin-right: 0.4rem;
+}
+
+/* Numbered steps ("How to join"): white cards with a yellow number badge.
+
+   <ol class="steps">
+     <li><h3>…</h3><p>…</p></li>
+   </ol> */
+.article-post ol.steps {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+
+  & li {
+    position: relative;
+    counter-increment: step;
+    margin: 0;
+    padding: 1.25rem 1.5rem 1.25rem 5rem;
+    min-height: 5rem;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 6px 10px 0 rgba(0, 0, 0, 0.1);
+  }
+
+  & li::before {
+    content: counter(step);
+    position: absolute;
+    left: 1.25rem;
+    top: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: #fff100;
+    color: #111;
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  & h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0 0 0.25rem;
+  }
+
+  & p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.7);
+    margin: 0;
+  }
+}
+
 /* Bootstrap's default heading sizes (h2 2rem, h3 1.75rem, …) are nearly as big
    as the post title, so tone them down inside blog posts. */
 .layout-post .article-post {
@@ -229,9 +319,10 @@ h2.card-title {
   }
 }
 
-/* Section headings inside a page (e.g. on the about page) use the same small
-   uppercase look as "Alle Beiträge" on the start page. */
-.layout-page .article-post .section-title {
+/* Section headings inside a page or post (e.g. on the about page and the
+   Slack page) use the same small uppercase look as "Alle Beiträge" on the
+   start page. */
+:is(.layout-page, .layout-post) .article-post .section-title {
   margin-top: 3rem;
 
   & h2 {
@@ -500,6 +591,11 @@ h2.card-title {
 
 .mainheading ul.tags {
   margin-bottom: 0.5rem;
+}
+
+/* Same gap below the tags when a post hides its date (hide_date). */
+.mainheading .after-post-tags:last-child {
+  margin-bottom: 1.5rem;
 }
 
 .post-meta-date {

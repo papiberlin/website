@@ -17,7 +17,7 @@ slug: english-speaker
 ---
 
 This website is in German right now, but don't worry. A lot of our members are expats. [Our
-Slack](https://join.slack.com/t/dadaberlin/shared_invite/zt-1skuexk5x-OUzSHVwxWWayPUHYjNfiAA) has a very active English channel and on our meetups we try to include everyone. Just send
+Slack](/pages/slack/) has a very active English channel and on our meetups we try to include everyone. Just send
 us an <a href="mailto:mail@papiberlin.de?subject=Slack&body=Slack invite">email</a> and
 we will invite you to it.
 

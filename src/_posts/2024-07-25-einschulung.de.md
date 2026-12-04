@@ -43,5 +43,5 @@ Thema Schule, nämlich:
 
 Falls Ihr noch mehr Fragen rund um das Thema Schule habt, kommt doch gern in
 unseren
-[Slack-Kanal](https://join.slack.com/t/dadaberlin/shared_invite/zt-1skuexk5x-OUzSHVwxWWayPUHYjNfiAA),
+[Slack-Kanal](/pages/slack/),
 dort haben wir immer ein offenes Ohr für euch.

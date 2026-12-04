@@ -42,5 +42,5 @@ publish two episodes on the topic of school:
 
 If you have more questions about the topic of school or parenting in general,
 feel free to join our [Slack
-channel](https://join.slack.com/t/dadaberlin/shared_invite/zt-1skuexk5x-OUzSHVwxWWayPUHYjNfiAA),
+channel](/en/pages/slack/),
 where we are happy to help you.
