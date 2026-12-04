@@ -6,7 +6,7 @@ en:
       We are a community of active fathers* in Berlin. Would you like to meet or exchange ideas
       with other fathers*? Or do you have questions and need help? Then you've come to the right
       place.
-    more: More about us...
+    more: More about us
   nav:
     start: Start
     parenting_resources: Parenting Resources
@@ -18,7 +18,7 @@ en:
   footer:
     headline: Active father*hood beyond gender stereotypes
     text: We are a group of fathers* and are happy to welcome anyone who wants to join us.
-    link: More about us ...
+    link: More about us
     find_us: "You can find us here:"
     languages: Languages
     fathers: Fathers*?
@@ -42,8 +42,14 @@ en:
     age: Age
     language: Language
     languages: Languages
-    missing_link: >-
-      If you know a website that is missing here, please [contact us](mailto:mail@papiberlin.de).
+    missing_title: Something missing?
+    missing_text: >-
+      If you know a website that is missing here, let us know in our Slack
+      chat or by email.
+    missing_button: Suggest a link
+    pinned: Our pick
+    link: link
+    links: links
   slack_cta:
     text: "We have a Slack chat for fathers*. Feel free to join."
     button: "Join our Slack"

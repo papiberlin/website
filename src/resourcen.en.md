@@ -1,26 +1,36 @@
 ---
-layout: post
+layout: page
 title: Parenting Resources
-comments: true
 permalink: /:locale/resourcen/
 description: Welcome to our parenting resources. Here we collect links to websites that we think are helpful.
 ---
-Welcome to our parenting resources. Here we collect links to websites that we think are helpful.
-So far we collected {{ site.data.resources | size }}. If you know of a website that is missing here, please [send us an email](/en/contact/) or join [our Slack chat](/en/pages/slack/).
 
-### Categories
+<div class="intro-block">
+  <p>
+    Welcome to our parenting resources. Here we collect links to websites that
+    we think are helpful. So far we collected {{ site.data.resources | size }}.
+  </p>
+</div>
 
 {% assign sortedItems = site.data.resource_categories | sort_natural: "title_en" %}
 
-<ul>
+<div class="tile-grid tile-grid--categories">
 {% for category in sortedItems %}
-  <li>
-    <a href="/en/resourcen/{{ category.id }}/">
-      {{ category.title_en }}
-    </a>
-    <p>
-    {{ category.description_en }}
-    </p>
-  </li>
+  {% assign link_count = 0 %}
+  {% for resource in site.data.resources %}
+    {% if resource.categories contains category.id or resource.pinned contains category.id %}
+      {% assign link_count = link_count | plus: 1 %}
+    {% endif %}
+  {% endfor %}
+  <a class="tile-card tile-card--link" href="/en/resourcen/{{ category.id }}/">
+    <div class="tile-card-icon"><i class="fa {{ category.icon }}" aria-hidden="true"></i></div>
+    <div class="tile-card-body">
+      <h2>{{ category.title_en }}</h2>
+      <p>{{ category.description_en }}</p>
+      <span class="tile-card-more">{{ link_count }} {% if link_count == 1 %}{{ "resources.link" | t }}{% else %}{{ "resources.links" | t }}{% endif %}</span>
+    </div>
+  </a>
 {% endfor %}
-</ul>
+</div>
+
+{% render "resources_missing" %}

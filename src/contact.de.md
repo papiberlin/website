@@ -10,10 +10,10 @@ ein Link, der in unseren Ressourcen fehlt, oder einfach nur Hallo sagen: Wir
 freuen uns, von dir zu hören. Such dir einfach den Weg aus, der dir am besten
 passt.
 
-<div class="contact-options">
-  <div class="contact-option">
-    <div class="contact-option-icon"><i class="fa fa-slack" aria-hidden="true"></i></div>
-    <div class="contact-option-body">
+<div class="tile-grid">
+  <div class="tile-card">
+    <div class="tile-card-icon"><i class="fa fa-slack" aria-hidden="true"></i></div>
+    <div class="tile-card-body">
       <h2>Slack</h2>
       <p>
         In unserem Slack-Chat tauschen sich viele Eltern aus Berlin aus. Hier
@@ -23,9 +23,9 @@ passt.
     </div>
   </div>
 
-  <div class="contact-option">
-    <div class="contact-option-icon"><i class="fa fa-envelope" aria-hidden="true"></i></div>
-    <div class="contact-option-body">
+  <div class="tile-card">
+    <div class="tile-card-icon"><i class="fa fa-envelope" aria-hidden="true"></i></div>
+    <div class="tile-card-body">
       <h2>E-Mail</h2>
       <p>
         Lieber ganz klassisch? Dann schreib uns eine E-Mail an

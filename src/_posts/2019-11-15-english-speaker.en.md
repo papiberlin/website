@@ -7,8 +7,12 @@ image: /assets/images/english.jpg
 image_description: A game of scrabble with the words "Read More"
 image_credit: Photo by <a href="https://unsplash.com/@nicolehoneywill_sincerelymedia">Nicole Honeywill</a>
 featured: true
-short_title: 🇩🇪 Wir sprechen auch Deutsch ❤️!
-short_body: Zur [deutschen Version von dieser Webseite](/).
+short_title: Wir sprechen auch Deutsch ❤️
+short_body: Diese Webseite gibt es auch auf Deutsch, und in unserem Slack gibt es einen deutschsprachigen Bereich.
+featured_icon: fa-language
+featured_button: Zur deutschen Version
+featured_link: /
+featured_lang: de
 slug: english-speaker
 ---
 

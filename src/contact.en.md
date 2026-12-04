@@ -9,10 +9,10 @@ Want to contact us? Whether you have questions about Elterngeld, Kita or
 parenting, a link that is missing from our resources, or just want to say
 hello: we are happy to hear from you. Just pick whichever way suits you best.
 
-<div class="contact-options">
-  <div class="contact-option">
-    <div class="contact-option-icon"><i class="fa fa-slack" aria-hidden="true"></i></div>
-    <div class="contact-option-body">
+<div class="tile-grid">
+  <div class="tile-card">
+    <div class="tile-card-icon"><i class="fa fa-slack" aria-hidden="true"></i></div>
+    <div class="tile-card-body">
       <h2>Slack</h2>
       <p>
         Lots of parents from Berlin chat in our Slack. This is usually the
@@ -22,9 +22,9 @@ hello: we are happy to hear from you. Just pick whichever way suits you best.
     </div>
   </div>
 
-  <div class="contact-option">
-    <div class="contact-option-icon"><i class="fa fa-envelope" aria-hidden="true"></i></div>
-    <div class="contact-option-body">
+  <div class="tile-card">
+    <div class="tile-card-icon"><i class="fa fa-envelope" aria-hidden="true"></i></div>
+    <div class="tile-card-body">
       <h2>Email</h2>
       <p>
         Prefer the classic way? Send us an email to

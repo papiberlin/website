@@ -109,16 +109,28 @@ h2.card-title {
   }
 }
 
-/* Contact page: one block per contact option (Slack, email) with a big yellow
-   icon tile, in the same yellow/shadow style as the Slack CTA. */
-.contact-options {
+/* Tile cards: a white card with a big yellow icon tile, in the same
+   yellow/shadow style as the Slack CTA. Used on the start page (Slack,
+   language), the contact page and the about page.
+
+   <div class="tile-grid">
+     <div class="tile-card">            (add tile-card--wide for icon on the left)
+       <div class="tile-card-icon"><i class="fa fa-…"></i></div>
+       <div class="tile-card-body"><h2>…</h2><p>…</p><a class="btn btn-primary">…</a></div>
+     </div>
+   </div> */
+.tile-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   gap: 1.5rem;
   margin: 2rem 0;
 }
 
-.contact-option {
+.tile-grid--wide {
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+}
+
+.tile-card {
   display: flex;
   flex-direction: column;
   background: #fff;
@@ -126,15 +138,18 @@ h2.card-title {
   box-shadow: 0 6px 10px 0 rgba(0, 0, 0, 0.1);
   overflow: hidden;
 
-  & h2 {
+  & h2,
+  & h3 {
     font-size: 1.3rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
+    text-wrap: balance;
   }
 
   & p {
     font-size: 1rem;
     line-height: 1.6;
+    color: rgba(0, 0, 0, 0.7);
     margin-bottom: 1.25rem;
   }
 
@@ -144,25 +159,316 @@ h2.card-title {
   }
 }
 
-.contact-option-icon {
+.tile-card-icon {
   display: flex;
+  flex: 0 0 120px;
   align-items: center;
   justify-content: center;
-  height: 140px;
   background: #fff100;
   color: #111;
-  font-size: 4.5rem;
+  font-size: 3.5rem;
 }
 
-.contact-option-body {
+.tile-card-body {
   display: flex;
   flex-direction: column;
   flex: 1;
   padding: 1.5rem;
 
-  /* Keep both buttons on the same baseline, even if the texts differ. */
+  /* Keep the buttons of neighbouring cards on the same baseline, even if the
+     texts differ. */
   & .btn {
     margin-top: auto;
     align-self: flex-start;
+  }
+
+  & > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* Icon tile on the left instead of on top. Falls back to the stacked layout
+   on phones. */
+@media (min-width: 576px) {
+  .tile-card--wide {
+    flex-direction: row;
+  }
+}
+
+/* Intro text with a yellow bar on the left. Used for the welcome text on the
+   start page and the intro of the about page. */
+.intro-block {
+  max-width: 760px;
+  margin-bottom: 2rem;
+  padding-left: 1.25rem;
+  border-left: 6px solid #fff100;
+
+  & h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  & p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: rgba(0, 0, 0, 0.8);
+    margin-bottom: 0.75rem;
+  }
+
+  & > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+.intro-block-more {
+  font-weight: 500;
+
+  &::after {
+    content: " →";
+  }
+}
+
+/* Section headings inside a page (e.g. on the about page) use the same small
+   uppercase look as "Alle Beiträge" on the start page. */
+.layout-page .article-post .section-title {
+  margin-top: 3rem;
+
+  & h2 {
+    margin-bottom: 0;
+  }
+
+  & h2::before {
+    top: 12px;
+  }
+
+  & span {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+}
+
+/* Category cards on the resources overview: smaller icon tiles, and the whole
+   card is one link. */
+.tile-grid--categories .tile-card-icon {
+  flex-basis: 90px;
+  font-size: 2.75rem;
+}
+
+.article-post a.tile-card--link,
+.article-post a.tile-card--link:hover,
+.article-post a.tile-card--link:focus-visible {
+  color: inherit;
+  text-decoration: none;
+}
+
+.article-post a.tile-card--link {
+  box-shadow: 0 6px 10px 0 rgba(0, 0, 0, 0.1);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.article-post a.tile-card--link:hover,
+.article-post a.tile-card--link:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.12);
+}
+
+.tile-card-more {
+  margin-top: auto;
+  align-self: flex-start;
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  &::after {
+    content: " →";
+  }
+}
+
+/* Resource category pages (_layouts/resource.html). The layout isn't "page",
+   so mirror the page title look of .layout-page here. */
+.layout-resource .section-title span {
+  font-size: 2rem;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.layout-resource .section-title h1::before {
+  top: 17px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  &::before {
+    content: "← ";
+  }
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+/* The title link is stretched over the whole card, so the card is clickable
+   everywhere. Links inside the description stay clickable on top of it. */
+.resource-card {
+  position: relative;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 4px;
+  border-top: 6px solid #fff100;
+  box-shadow: 0 6px 10px 0 rgba(0, 0, 0, 0.1);
+  transition: transform 0.15s, box-shadow 0.15s;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.12);
+  }
+
+  & h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 0.25rem;
+    text-wrap: balance;
+  }
+
+  & h2 a,
+  & h2 a:hover,
+  & h2 a:focus-visible {
+    color: #111;
+    box-shadow: none;
+    text-decoration: none;
+  }
+
+  & h2 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  & .resource-description a {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.resource-card--pinned {
+  border-top-color: #5a4ee6;
+}
+
+.resource-pin {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0 0.5rem;
+  border-radius: 3px;
+  background: #5a4ee6;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.resource-host {
+  font-size: 0.85rem;
+  /* #999 would only reach 2.85:1 on white, this is 5.3:1 (WCAG AA). */
+  color: #6b6b6b;
+  margin-bottom: 0.75rem;
+}
+
+.resource-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  padding: 0;
+  margin: 0 0 0.75rem;
+  list-style: none;
+
+  & li {
+    color: #555;
+    font-size: 0.85rem;
+    font-weight: 500;
+    line-height: 1.6;
+  }
+}
+
+.resource-description p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(0, 0, 0, 0.7);
+  margin-bottom: 0;
+}
+
+/* Text links: a dark line (good contrast, so links are recognisable for
+   everyone). On hover and keyboard focus a yellow brand fill grows from the
+   bottom up behind the text.
+
+   Line and fill are background layers so the fill can be animated and the
+   line stays on top of it. :where() keeps the specificity low, so cards and
+   buttons can switch them off easily. */
+.article-post :where(a:not(.btn, .tile-card--link)),
+.intro-block-more,
+.back-link,
+.tile-card-more {
+  color: inherit;
+  text-decoration: none;
+  padding-bottom: 2px;
+  background-image: linear-gradient(#111, #111), linear-gradient(#fff100, #fff100);
+  background-repeat: no-repeat;
+  background-position: 0 100%, 0 100%;
+  background-size: 100% 2px, 100% 0;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size 0.2s ease;
+}
+
+.intro-block-more,
+.back-link {
+  color: #111;
+}
+
+.article-post :where(a:not(.btn, .tile-card--link)):hover,
+.article-post :where(a:not(.btn, .tile-card--link)):focus-visible,
+.intro-block-more:hover,
+.intro-block-more:focus-visible,
+.back-link:hover,
+.back-link:focus-visible,
+.tile-card--link:hover .tile-card-more,
+.tile-card--link:focus-visible .tile-card-more {
+  color: #111;
+  text-decoration: none;
+  background-size: 100% 2px, 100% 100%;
+}
+
+/* The title of a resource card is stretched over the whole card, so it
+   doesn't need the link line. */
+.resource-card h2 a {
+  padding-bottom: 0;
+  background: none;
+}
+
+/* No animations for people who asked their system for less motion: no card
+   lift, and the yellow link line switches to the filled state instantly.
+   Keep this block at the end of the file so it wins over the rules above. */
+@media (prefers-reduced-motion: reduce) {
+  a,
+  a:hover,
+  .article-post :where(a:not(.btn, .tile-card--link)),
+  .intro-block-more,
+  .back-link,
+  .tile-card-more,
+  .article-post a.tile-card--link,
+  .resource-card {
+    transition: none;
+  }
+
+  .article-post a.tile-card--link:hover,
+  .resource-card:hover {
+    transform: none;
   }
 }

@@ -1,18 +1,16 @@
-<!-- Home Jumbotron
+<!-- Welcome
 ================================================== -->
-<section class="intro full-width">
-    <div class="wrapintro">
-        <h1>Papi Berlin</h1>
-        <p class="lead">{{ "home.lead" | t }}</p>
-        <a href="{{ "/about/" | in_locale | relative_url }}" class="btn">{{ "home.more" | t }}</a>
-    </div>
+<section class="intro-block">
+    <h1>Papi Berlin</h1>
+    <p>{{ "home.lead" | t }}</p>
+    <a href="{{ "/about/" | in_locale | relative_url }}" class="intro-block-more">{{ "home.more" | t }}</a>
 </section>
 
-<!-- Featured
+<!-- Highlights (Slack, language)
 ================================================== -->
 <section class="featured-posts">
 
-    <div class="row listfeaturedtag">
+    <div class="tile-grid tile-grid--wide">
 
         {% for post in featured_posts %}
 

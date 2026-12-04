@@ -7,8 +7,12 @@ image: /assets/images/english.jpg
 image_description: Ein Scrabble Spiel mit dem Worten "Read More"
 image_credit: Foto von <a href="https://unsplash.com/@nicolehoneywill_sincerelymedia">Nicole Honeywill</a>
 featured: true
-short_title: 🇬🇧 We also speak english ❤️!
-short_body: Switch to the [english version of this website](/en/).
+short_title: We also speak English ❤️
+short_body: A lot of our members are expats. Our Slack has a very active English channel, and at our meetups we try to include everyone.
+featured_icon: fa-language
+featured_button: Switch to English
+featured_link: /en/
+featured_lang: en
 slug: english-speaker
 ---
 

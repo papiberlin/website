@@ -1,26 +1,37 @@
 ---
-layout: post
+layout: page
 title: Eltern Ressourcen
-comments: true
 permalink: /:locale/resourcen/
 description: Willkommen bei unseren Eltern Ressourcen. Hier sammeln wir Links zu Webseiten, die wir für hilfreich halten.
 ---
-Willkommen bei unseren Eltern Ressourcen. Hier sammeln wir Links zu Webseiten, die wir für hilfreich halten.
-Bis jetzt sind schon {{ site.data.resources | size }} zusammengekommen. Wenn du eine Webseite kennst, die hier fehlt, dann schreib uns doch [eine E-Mail](/contact/) oder komm [in unseren Slack-Chat](/pages/slack/).
 
-### Kategorien
+<div class="intro-block">
+  <p>
+    Willkommen bei unseren Eltern Ressourcen. Hier sammeln wir Links zu
+    Webseiten, die wir für hilfreich halten. Bis jetzt sind schon
+    {{ site.data.resources | size }} zusammengekommen.
+  </p>
+</div>
 
 {% assign sortedItems = site.data.resource_categories | sort_natural: "title_de" %}
 
-<ul>
+<div class="tile-grid tile-grid--categories">
 {% for category in sortedItems %}
-  <li>
-    <a href="/resourcen/{{ category.id }}/">
-      {{ category.title_de }}
-    </a>
-    <p>
-    {{ category.description_de }}
-    </p>
-  </li>
+  {% assign link_count = 0 %}
+  {% for resource in site.data.resources %}
+    {% if resource.categories contains category.id or resource.pinned contains category.id %}
+      {% assign link_count = link_count | plus: 1 %}
+    {% endif %}
+  {% endfor %}
+  <a class="tile-card tile-card--link" href="/resourcen/{{ category.id }}/">
+    <div class="tile-card-icon"><i class="fa {{ category.icon }}" aria-hidden="true"></i></div>
+    <div class="tile-card-body">
+      <h2>{{ category.title_de }}</h2>
+      <p>{{ category.description_de }}</p>
+      <span class="tile-card-more">{{ link_count }} {% if link_count == 1 %}{{ "resources.link" | t }}{% else %}{{ "resources.links" | t }}{% endif %}</span>
+    </div>
+  </a>
 {% endfor %}
-</ul>
+</div>
+
+{% render "resources_missing" %}
