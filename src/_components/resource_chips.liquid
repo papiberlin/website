@@ -14,18 +14,20 @@
         <h2 id="resource-chips-title"><span>{{ "home.resources_title" | t }}</span></h2>
     </div>
 
-    <ul class="resource-chips-list">
-        {%- for category in categories %}
-        {%- assign category_url = "/resourcen/" | append: category.id | append: "/" %}
-        <li>
-            <a class="resource-chip" href="{{ category_url | in_locale | relative_url }}">
-                <i class="fa {{ category.icon }}" aria-hidden="true"></i>
-                <span>{{ category[short_title_key] | default: category[title_key] }}</span>
-                <span class="resource-chip-count">{{ category.count }}<span class="sr-only"> {% if category.count == 1 %}{{ "resources.link" | t }}{% else %}{{ "resources.links" | t }}{% endif %}</span></span>
-            </a>
-        </li>
-        {%- endfor %}
-    </ul>
+    <div class="resource-chips-scroller">
+        <ul class="resource-chips-list">
+            {%- for category in categories %}
+            {%- assign category_url = "/resourcen/" | append: category.id | append: "/" %}
+            <li>
+                <a class="resource-chip" href="{{ category_url | in_locale | relative_url }}">
+                    <i class="fa {{ category.icon }}" aria-hidden="true"></i>
+                    <span>{{ category[short_title_key] | default: category[title_key] }}</span>
+                    <span class="resource-chip-count">{{ category.count }}<span class="sr-only"> {% if category.count == 1 %}{{ "resources.link" | t }}{% else %}{{ "resources.links" | t }}{% endif %}</span></span>
+                </a>
+            </li>
+            {%- endfor %}
+        </ul>
+    </div>
 
     <a class="resource-chip resource-chip--all" href="{{ resources_url }}">{{ "home.resources_all" | t }}</a>
 </section>

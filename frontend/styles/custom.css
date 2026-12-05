@@ -460,15 +460,27 @@ h2.card-title {
 }
 
 @media (max-width: 575px) {
+  /* The bleed and the fade sit on a wrapper that clips, not on the scrolling
+     list itself: Mobile Safari doesn't reliably clip a scroller that has a
+     mask, and it ignores `overflow-x: hidden` on body, so the full row of
+     chips would otherwise widen the whole page. */
+  .resource-chips-scroller {
+    margin: 0 -15px;
+    overflow: hidden;
+    mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+  }
+
   .resource-chips-list {
     flex-wrap: nowrap;
     overflow-x: auto;
-    margin: 0 -15px;
     padding: 0.25rem 15px 0.75rem;
     scroll-snap-type: x proximity;
     scroll-padding-inline: 15px;
     scrollbar-width: none;
-    mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
 
     & li {
       scroll-snap-align: start;
