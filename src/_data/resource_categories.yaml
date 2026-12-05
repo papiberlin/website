@@ -108,3 +108,15 @@
   description_de: Alles rund ums grosse Thema Basteln.
   title_en: Crafting
   description_en: Everything you need for crafting.
+- id: benefits
+  icon: fa-file-text-o
+  title_de: Elterngeld & Behörden
+  description_de: Elterngeld, Kindergeld, Elternzeit und all der Papierkram, der mit einem Kind kommt. Hier sind die offiziellen Seiten dazu.
+  title_en: Benefits & Paperwork
+  description_en: Elterngeld (parental allowance), Kindergeld (child benefit), parental leave and all the paperwork that comes with a child. Here are the official websites.
+- id: health
+  icon: fa-medkit
+  title_de: Gesundheit & Notfälle
+  description_de: Wenn das Kind krank ist, nachts um drei oder am Wochenende. Seiten, die man kennen sollte, bevor man sie braucht.
+  title_en: Health & Emergencies
+  description_en: When your child is sick, at three in the morning or on the weekend. Websites worth knowing before you need them.

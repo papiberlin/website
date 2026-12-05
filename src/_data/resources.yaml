@@ -74,14 +74,14 @@
   url: https://anton.app/de/
   lang: ["de", "en", "fr", "es"]
 
-- title_de: Fiete Math-Kinder Mathe Spiel
-  title_en: Fiete Math - Children's Math Game
+- title_de: Ahoiii - Die Fiete-Apps
+  title_en: Ahoiii - The Fiete Apps
   categories: ["learning", "digital-games"]
-  description_de: Wunderschöne App, mit der euer Kind spielerisch Rechnen lernen
-  description_en: Beautiful app that helps your child learn math in a playful way.
+  description_de: Das Kölner Studio hinter den Fiete-Apps entwickelt großartige Lernspiele wie Fiete Math oder Fiete Math Climber, mit denen Kinder spielerisch rechnen lernen.
+  description_en: The Cologne studio behind the Fiete apps creates amazing learning games like Fiete Math or Fiete Math Climber, which let kids learn math in a playful way.
   age: 5-9
-  url: https://apps.apple.com/de/app/fiete-math-kinder-mathe-spiel/id1052109508
-  lang: ["en"]
+  url: https://www.ahoiii.com/
+  lang: ["de", "en"]
 
 - title_de: Kinderfahrradfinder
   title_en: Kinderfahrradfinder
@@ -440,7 +440,7 @@
   title_en: Baby Berlin iOS
   description_en: Keep all appointments, deadlines, applications, office visits, and to-dos during pregnancy and after childbirth stress-free in sight.
   url: https://apps.apple.com/de/app/baby-berlin/id6472043925
-  categories: ["apps", "berlin"]
+  categories: ["apps", "berlin", "benefits"]
   lang: ["de", "en"]
 
 - title_de: Baby Berlin Android
@@ -448,7 +448,7 @@
   title_en: Baby Berlin Android
   description_en: Keep all appointments, deadlines, applications, office visits, and to-dos during pregnancy and after childbirth stress-free in sight.
   url: https://play.google.com/store/apps/details?id=de.gesundheitbb.baby
-  categories: ["apps", "berlin"]
+  categories: ["apps", "berlin", "benefits"]
   lang: ["de", "en"]
 
 - title_de: Embryotox
@@ -456,7 +456,7 @@
   title_en: Embryotox
   description_en: An information platform about drug safety during pregnancy and breastfeeding.
   url: https://www.embryotox.de/
-  categories: ["apps"]
+  categories: ["apps", "health"]
   lang: ["de"]
 
 - title_de: Kita-Navigator Berlin
@@ -464,7 +464,7 @@
   title_en: Kita-Navigator Berlin
   description_en: An online platform for searching and registering for daycare centers (Kitas) in Berlin.
   url: https://kita-navigator.berlin.de/
-  categories: ["apps", "berlin"]
+  categories: ["apps", "berlin", "benefits"]
   lang: ["de"]
 
 - title_de: Contraction Timer iOS
@@ -472,7 +472,7 @@
   title_en: Contraction Timer iOS
   description_en: Hopefully, you'll only need this app for a few hours, but then it's very helpful. During contractions, you don't want to and can't calculate in your head how long ago the last contraction was.
   url: https://apps.apple.com/us/app/contraction-timer-counter-9m/id877303791
-  categories: ["apps"]
+  categories: ["apps", "health"]
   lang: ["de", "en", "fr", "es"]
 
 - title_de: All About Berlin
@@ -775,7 +775,7 @@
   description_en: The current air pollution levels at official monitoring points in Berlin
   url: https://luftdaten.berlin.de/lqi
   lang: ["de"]
-  categories: ["berlin"]
+  categories: ["berlin", "health"]
 
 - title_de: Sago Mini Serie
   title_en: Sago Mini Series
@@ -1053,7 +1053,7 @@
   age: 0-
   description_de: Kostenloser Newsletter des Berliner Senats mit Infos zu Entwicklung und Erziehung, passend zum Geburtsdatum deines Kindes.
   description_en: Free newsletter funded by the Berlin Senate with information on child development and parenting, timed to your child's date of birth.
-  categories: ["berlin"]
+  categories: ["berlin", "health"]
   lang: ["de", "en", "tr", "uk", "ar", "pl"]
 
 - title_de: Einmaleins.at
@@ -1090,3 +1090,303 @@
   description_en: Huge store for craft, art and model-making supplies at Moritzplatz. From paper and paint to wood, plastics and tools, you'll find almost everything here, also in their online shop.
   url: https://www.modulor.de/
   lang: ["de", "en"]
+
+- title_de: Familienportal des Bundes
+  title_en: Familienportal des Bundes (Federal Family Portal)
+  categories: ["benefits"]
+  description_de: Das offizielle Portal des Bundesfamilienministeriums bündelt alles zu staatlichen Familienleistungen wie Elterngeld, Elternzeit und Kinderzuschlag, dazu gesetzliche Regelungen und Beratungsangebote.
+  description_en: The official portal of the Federal Family Ministry bundles everything about state family benefits like Elterngeld (parental allowance), parental leave and Kinderzuschlag (child supplement), plus legal rules and counselling services.
+  url: https://familienportal.de/
+  lang: ["de"]
+
+- title_de: Elterngeldrechner
+  title_en: Elterngeldrechner (Parental Allowance Calculator)
+  categories: ["benefits"]
+  description_de: Der offizielle Rechner des Familienportals zeigt unverbindlich, wie viel Elterngeld ihr bekommen könnt. Mit Planer, um die Monate zwischen beiden Eltern aufzuteilen.
+  description_en: The official calculator of the Federal Family Portal gives you a non-binding estimate of how much Elterngeld (parental allowance) you can get. Includes a planner to split the months between both parents.
+  url: https://familienportal.de/familienportal/meta/egr
+  lang: ["de"]
+
+- title_de: Familienkasse - Kindergeld & Kinderzuschlag
+  title_en: Familienkasse - Kindergeld & Kinderzuschlag (Child Benefit)
+  categories: ["benefits"]
+  description_de: Bei der Familienkasse der Bundesagentur für Arbeit beantragt ihr Kindergeld und Kinderzuschlag, auch direkt online.
+  description_en: The Familienkasse of the Federal Employment Agency is where you apply for Kindergeld (child benefit) and Kinderzuschlag (child supplement), also directly online.
+  url: https://www.arbeitsagentur.de/familie-und-kinder
+  lang: ["de"]
+
+- title_de: Giftnotruf Berlin
+  title_en: Giftnotruf Berlin (Poison Control)
+  categories: ["health", "berlin"]
+  description_de: "Der Giftnotruf der Charité berät rund um die Uhr am Telefon, wenn euer Kind etwas Giftiges erwischt haben könnte: Medikamente, Putzmittel, Pflanzen oder Tiere. Die Nummer gehört ins Handy, bevor man sie braucht."
+  description_en: "The Charité poison control centre gives advice by phone around the clock if your child might have swallowed or touched something poisonous: medicine, cleaning products, plants or animals. Save the number on your phone before you need it."
+  url: https://giftnotruf.charite.de/
+  lang: ["de", "en"]
+
+- title_de: 116117 - Ärztlicher Bereitschaftsdienst
+  title_en: 116117 - Out-of-Hours Medical Service
+  categories: ["health"]
+  description_de: Wenn die Kinderarztpraxis geschlossen ist, nachts oder am Wochenende, hilft die 116117 weiter. Auf der Webseite gibt es außerdem Arztsuche und Terminvereinbarung.
+  description_en: When the paediatrician's practice is closed, at night or on the weekend, call 116117. The website also helps you find doctors and book appointments.
+  url: https://www.116117.de/
+  lang: ["de"]
+
+- title_de: Kinderärzte im Netz
+  title_en: Kinderärzte im Netz
+  categories: ["health"]
+  description_de: Die Gesundheitsplattform des Berufsverbands der Kinder- und Jugendärzt*innen (BVKJ) erklärt Krankheiten, Vorsorgeuntersuchungen (U-Untersuchungen) und Impfungen.
+  description_en: The health platform of the German association of paediatricians (BVKJ) explains illnesses, check-ups (U-Untersuchungen) and vaccinations.
+  age: 0-18
+  url: https://www.kinderaerzte-im-netz.de/
+  lang: ["de"]
+
+- title_de: kindergesundheit-info.de
+  title_en: kindergesundheit-info.de
+  categories: ["health"]
+  description_de: Aktuelle und unabhängige Informationen zu Gesundheit und Entwicklung von Kindern von 0 bis 6 Jahren, von Schlafen und Essen bis zu Unfallschutz.
+  description_en: Up-to-date and independent information about the health and development of children from 0 to 6 years, from sleeping and eating to accident prevention.
+  age: 0-6
+  url: https://www.kindergesundheit-info.de/
+  lang: ["de"]
+
+- title_de: Berliner Schulverzeichnis
+  title_en: Berliner Schulverzeichnis (Berlin School Directory)
+  categories: ["school", "berlin"]
+  description_de: Das offizielle Verzeichnis aller Berliner Schulen. Hier findet ihr Schulen in eurer Nähe samt Profil, Angeboten und Kontaktdaten.
+  description_en: The official directory of all schools in Berlin. Find schools near you with their profile, programmes and contact details.
+  url: https://www.bildung.berlin.de/Schulverzeichnis/
+  lang: ["de"]
+
+- title_de: Schulferien.org
+  title_en: Schulferien.org
+  categories: ["school", "vacation"]
+  description_de: Schulferien und Feiertage aller Bundesländer auf einen Blick. Praktisch, um den nächsten Urlaub zu planen.
+  description_en: School holidays and public holidays for all German states at a glance. Handy for planning your next vacation.
+  url: https://www.schulferien.org/
+  lang: ["de"]
+
+- title_de: SCHAU HIN!
+  title_en: SCHAU HIN!
+  categories: ["media"]
+  description_de: "Der Elternratgeber der Initiative SCHAU HIN! erklärt, was Kinder mit Medien machen, und hilft bei der Medienerziehung: von Bildschirmzeit über Apps bis zu Social Media."
+  description_en: "The parents' guide of the SCHAU HIN! initiative explains what children do with media and helps with media education: from screen time to apps and social media."
+  url: https://www.schau-hin.info/
+  lang: ["de"]
+
+- title_de: klicksafe
+  title_en: klicksafe
+  categories: ["media"]
+  description_de: Die EU-Initiative für mehr Sicherheit im Netz hat Infos und Tipps für Eltern rund um Medienkompetenz, Cybermobbing, Datenschutz und mehr.
+  description_en: The EU initiative for a safer internet has information and tips for parents about media literacy, cyberbullying, privacy and more.
+  url: https://www.klicksafe.de/
+  lang: ["de", "en"]
+
+- title_de: Medien kindersicher
+  title_en: Medien kindersicher
+  categories: ["media"]
+  description_de: Schritt-für-Schritt-Anleitungen, wie ihr Smartphones, Tablets, Konsolen, Streamingdienste und Apps kindersicher einrichtet.
+  description_en: Step-by-step guides on how to set up parental controls for smartphones, tablets, consoles, streaming services and apps.
+  url: https://www.medien-kindersicher.de/
+  lang: ["de"]
+
+- title_de: Internet-ABC
+  title_en: Internet-ABC
+  categories: ["media", "learning"]
+  description_de: Die unabhängige Plattform erklärt Kindern, Eltern und Lehrkräften den sicheren Umgang mit dem Internet. Mit Lernmodulen und Spielen für Kinder.
+  description_en: The independent platform explains the safe use of the internet to children, parents and teachers. With learning modules and games for kids.
+  age: 5-12
+  url: https://www.internet-abc.de/
+  lang: ["de"]
+
+- title_de: fragFINN
+  title_en: fragFINN
+  categories: ["learning"]
+  description_de: Die Suchmaschine für Kinder bis 12 Jahre. Sie findet nur kindgeeignete Seiten, die vorher von Medienpädagog*innen geprüft wurden.
+  description_en: The search engine for children up to 12. It only finds child-friendly websites that were checked by media educators.
+  age: 6-12
+  url: https://www.fragfinn.de/
+  lang: ["de"]
+
+- title_de: Blinde Kuh
+  title_en: Blinde Kuh
+  categories: ["learning"]
+  description_de: Seit über 25 Jahren ein einfacher Einstieg ins Internet für Kinder. Die ehemalige Kindersuchmaschine sammelt Kinderseiten, Wissen und Nachrichten.
+  description_en: A simple way into the internet for kids for more than 25 years. The former children's search engine collects websites, knowledge and news for children.
+  age: 6-12
+  url: https://www.blinde-kuh.de/
+  lang: ["de"]
+
+- title_de: Calliope mini
+  title_en: Calliope mini
+  categories: ["learning"]
+  description_de: Ein kleiner Mikrocontroller, mit dem Kinder ab der 3. Klasse spielerisch programmieren lernen. Mit LEDs, Sensoren und Knöpfen, und vielen Projekten zum Nachbauen.
+  description_en: A small microcontroller that lets kids from 3rd grade on learn to code in a playful way. With LEDs, sensors and buttons, and lots of projects to build.
+  age: 8-14
+  url: https://calliope.cc/
+  lang: ["de", "en", "es"]
+
+- title_de: Deutscher Jugendliteraturpreis
+  title_en: Deutscher Jugendliteraturpreis (German Youth Literature Award)
+  categories: ["reading"]
+  description_de: Das "Spiel des Jahres" für Bücher. Die Nominierungs- und Gewinnerlisten des Arbeitskreises für Jugendliteratur sind eine Fundgrube für gute Bilder-, Kinder- und Jugendbücher.
+  description_en: The "Spiel des Jahres" for books. The lists of nominees and winners are a treasure trove of good picture books, children's books and young adult books.
+  age: 2-18
+  url: https://www.jugendliteratur.org/
+  lang: ["de"]
+
+- title_de: Ohrenbär
+  title_en: Ohrenbär
+  categories: ["podcast-kids"]
+  description_de: Der ARD-Podcast von rbb und NDR mit Hörgeschichten für Kinder. Perfekt zum Einschlafen.
+  description_en: The ARD podcast by rbb and NDR with audio stories for children. Perfect for bedtime.
+  age: 4-8
+  url: https://www.ohrenbaer.de/
+  lang: ["de"]
+
+- title_de: FEZ-Berlin
+  title_en: FEZ-Berlin
+  categories: ["events", "birthdays", "berlin"]
+  description_de: Riesiges Kinder-, Jugend- und Familienzentrum in der Wuhlheide mit Kindertheater, Kindermuseum, Schwimmhalle, Raumfahrtzentrum, großem Außengelände, Ferienprogramm und Kindergeburtstagen.
+  description_en: Huge centre for children, teens and families in the Wuhlheide with children's theatre, children's museum, swimming pool, space centre, a big outdoor area, holiday programmes and birthday parties.
+  age: 0-18
+  url: https://fez-berlin.de/
+  lang: ["de"]
+
+- title_de: MACHmit! Museum für Kinder
+  title_en: MACHmit! Museum for Children
+  categories: ["events", "birthdays", "berlin"]
+  description_de: Mitmach-Museum in einer ehemaligen Kirche am Prenzlauer Berg, in dem Kinder anfassen, ausprobieren und selbst aktiv werden dürfen. Kindergeburtstage kann man hier auch feiern.
+  description_en: Hands-on museum in a former church in Prenzlauer Berg where kids are allowed to touch, try things out and get active themselves. You can also celebrate birthday parties here.
+  url: https://machmitmuseum.de/
+  lang: ["de"]
+
+- title_de: GRIPS Theater
+  title_en: GRIPS Theater
+  categories: ["events", "berlin"]
+  description_de: Das berühmte Kinder- und Jugendtheater am Hansaplatz, bekannt für Stücke wie "Linie 1", die Kinder und ihre Themen ernst nehmen.
+  description_en: The famous children's and youth theatre at Hansaplatz, known for plays like "Linie 1" that take children and their issues seriously.
+  url: https://www.grips-theater.de/
+  lang: ["de", "en"]
+
+- title_de: Theater an der Parkaue
+  title_en: Theater an der Parkaue
+  categories: ["events", "berlin"]
+  description_de: Das Junge Staatstheater Berlin in Lichtenberg mit Stücken für Kinder und Jugendliche, die Altersangaben helfen bei der Auswahl.
+  description_en: Berlin's state theatre for young audiences in Lichtenberg, with plays for children and teens. The age recommendations help you pick the right one.
+  url: https://www.parkaue.de/
+  lang: ["de"]
+
+- title_de: ATZE Musiktheater
+  title_en: ATZE Musiktheater
+  categories: ["events", "berlin"]
+  description_de: Musiktheater für Kinder und Familien im Wedding. "Atze" heißt auf Berlinerisch großer Bruder oder bester Freund, und genau so wollen die Stücke sein.
+  description_en: Music theatre for children and families in Wedding. "Atze" is Berlin slang for big brother or best friend, and that's exactly what the plays want to be.
+  url: https://atzeberlin.de/
+  lang: ["de"]
+
+- title_de: Jugend im Museum
+  title_en: Jugend im Museum
+  categories: ["events", "crafting", "berlin"]
+  description_de: Seit 1972 bietet der Verein kreative Kurse und Ferienkurse für Kinder und Jugendliche an, inspiriert von den Berliner Museen. Im Mittelpunkt steht das eigene künstlerische Tun.
+  description_en: Since 1972, this association has offered creative courses and holiday courses for children and teens, inspired by Berlin's museums. The focus is on making art yourself.
+  url: https://www.jugend-im-museum.de/
+  lang: ["de"]
+
+- title_de: Berliner Bäder
+  title_en: Berliner Bäder (Berlin Pools)
+  categories: ["berlin"]
+  description_de: Alle Frei-, Hallen- und Spaßbäder Berlins mit Öffnungszeiten. Außerdem gibt es hier die Schwimmkurse für Kinder.
+  description_en: All of Berlin's outdoor, indoor and leisure pools with opening hours. This is also where you find swimming courses for kids.
+  url: https://www.berlinerbaeder.de/
+  lang: ["de"]
+
+- title_de: DJH Jugendherbergen
+  title_en: DJH Youth Hostels
+  categories: ["vacation"]
+  description_de: Rund 400 Jugendherbergen in ganz Deutschland, viele davon mit Familienzimmern. Eine günstige Möglichkeit für Familienurlaub und Wochenendausflüge.
+  description_en: Around 400 youth hostels all over Germany, many with family rooms. An affordable option for family vacations and weekend trips.
+  url: https://www.jugendherberge.de/
+  lang: ["de", "en", "fr"]
+
+- title_de: LandReise
+  title_en: LandReise
+  categories: ["vacation"]
+  description_de: Urlaub auf dem Land mit Kindern. Bauernhöfe, Ferienhäuser, Berghütten und Landhotels in Deutschland und Europa.
+  description_en: Countryside vacations with kids. Farms, holiday homes, mountain huts and country hotels in Germany and Europe.
+  url: https://www.landreise.de/
+  lang: ["de"]
+
+- title_de: Bauernhofurlaub.de
+  title_en: Bauernhofurlaub.de
+  categories: ["vacation"]
+  description_de: Ferien auf Höfen mit aktiver Landwirtschaft, ganz nah bei den Tieren. Für viele Kinder der schönste Urlaub überhaupt.
+  description_en: Holidays on working farms, up close with the animals. For many kids the best vacation ever.
+  url: https://www.bauernhofurlaub.de/
+  lang: ["de"]
+
+- title_de: ADAC Kindersitze
+  title_en: ADAC Kindersitze (Car Seats)
+  categories: ["shopping-advice"]
+  description_de: Die Kindersitz-Tests des ADAC der letzten Jahre, dazu ein Kindersitzberater und alles Wichtige zum Thema Autokindersitz.
+  description_en: The ADAC car seat tests of recent years, plus a car seat advisor and everything important about child car seats.
+  age: 0-12
+  url: https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/kindersitze/
+  lang: ["de"]
+
+- title_de: ÖKO-TEST
+  title_en: ÖKO-TEST
+  categories: ["shopping-advice"]
+  description_de: Unabhängige Tests seit über 40 Jahren, auch zu vielen Familienprodukten wie Spielzeug, Kinderwagen, Windeln oder Babynahrung.
+  description_en: Independent tests for more than 40 years, including many family products like toys, prams, nappies or baby food.
+  url: https://www.oekotest.de/
+  lang: ["de"]
+
+- title_de: Kleinanzeigen
+  title_en: Kleinanzeigen
+  categories: ["shopping-advice"]
+  description_de: Kinder wachsen schneller aus Kleidung, Fahrrädern und Kinderwagen heraus, als man gucken kann. Auf Kleinanzeigen findet man vieles gebraucht und günstig, und wird es auch wieder los.
+  description_en: Kids grow out of clothes, bikes and prams faster than you can blink. Kleinanzeigen is the place to buy lots of it second-hand and cheap, and to sell it again.
+  url: https://www.kleinanzeigen.de/
+  lang: ["de"]
+
+- title_de: nebenan.de
+  title_en: nebenan.de
+  categories: ["apps"]
+  description_de: Das soziale Netzwerk für eure Nachbarschaft. Praktisch, um Kindersachen zu verschenken oder zu tauschen, Empfehlungen zu bekommen und andere Familien im Kiez kennenzulernen.
+  description_en: The social network for your neighbourhood. Handy for giving away or swapping kids' stuff, getting recommendations and meeting other families in your Kiez.
+  url: https://nebenan.de/
+  lang: ["de"]
+
+- title_de: Berliner Familienportal
+  title_en: Berliner Familienportal (Berlin Family Portal)
+  categories: ["benefits", "berlin"]
+  description_de: Die zentrale Anlaufstelle des Berliner Senats für alle Fragen rund ums Familienleben in Berlin, von Elterngeld und Kita bis zu Beratung und Freizeit. Das Berliner Gegenstück zum Familienportal des Bundes.
+  description_en: The Berlin Senate's central hub for all questions about family life in Berlin, from Elterngeld (parental allowance) and Kita to counselling and leisure. The Berlin counterpart to the Federal Family Portal.
+  url: https://familienportal.berlin.de/
+  lang: ["de"]
+
+- title_de: Kita-Gutschein Berlin
+  title_en: Kita-Gutschein Berlin (Kita Voucher)
+  categories: ["benefits", "berlin"]
+  description_de: Ohne Kita-Gutschein kein Kitaplatz. Hier erklärt der Senat, wie und wann ihr den Gutschein beim Jugendamt beantragt, und was es mit dem Willkommensgutschein auf sich hat.
+  description_en: No Kita place without a Kita-Gutschein (Kita voucher). The Senate explains how and when to apply for it at the Jugendamt (youth welfare office), and what the Willkommensgutschein (welcome voucher) is about.
+  age: 0-6
+  url: https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/
+  lang: ["de"]
+
+- title_de: Berliner Notdienst Kinderschutz
+  title_en: Berliner Notdienst Kinderschutz (Child Protection Emergency Service)
+  categories: ["health", "berlin"]
+  description_de: Rund um die Uhr an 365 Tagen im Jahr erreichbar, für Kinder, Jugendliche und Eltern in Krisen- und Notsituationen, und für alle, die sich Sorgen um ein Kind machen.
+  description_en: Available around the clock, 365 days a year, for children, teens and parents in crisis and emergency situations, and for anyone who is worried about a child.
+  age: 0-18
+  url: https://www.berlin.de/notdienst-kinderschutz/
+  lang: ["de"]
+
+- title_de: Hebammensuche des Berliner Hebammenverbands
+  title_en: Midwife Search of the Berlin Midwives' Association
+  categories: ["health", "berlin"]
+  description_de: Eine Hebamme in Berlin zu finden ist nicht leicht, deshalb am besten früh in der Schwangerschaft anfangen. Die Suche des Berliner Hebammenverbands hilft dabei.
+  description_en: Finding a midwife in Berlin isn't easy, so it's best to start early in the pregnancy. The search of the Berlin Midwives' Association helps with that.
+  url: https://berliner-hebammenverband.de/hebammensuche/
+  lang: ["de"]
