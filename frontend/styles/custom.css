@@ -401,7 +401,13 @@ h2.card-title {
   list-style: none;
 }
 
+/* `position: relative` makes the chip the containing block of the absolutely
+   positioned .sr-only count label inside it. Without it, those labels hang off
+   .container, escape the clipping of the sideways-scrolling list on phones and
+   stretch the page to the full width of the chip row (visible on iOS Safari,
+   which ignores `overflow-x: hidden` on body). */
 .resource-chip {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
