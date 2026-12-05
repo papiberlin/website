@@ -7,7 +7,20 @@
 # so that `_layouts/resource.html` only ever sees `title` and `description`.
 class Builders::ResourceCategories < SiteBuilder
   def build
+    generator :count_category_resources
     generator :generate_category_pages
+  end
+
+  # Stores the number of resources in each category as `count` on the category
+  # in `site.data.resource_categories`, so templates (e.g. the category chips on
+  # the start page) can show and sort by it without counting in Liquid.
+  def count_category_resources
+    site.data.resource_categories.each do |category|
+      category["count"] = site.data.resources.count do |resource|
+        Array(resource["categories"]).include?(category["id"]) ||
+          Array(resource["pinned"]).include?(category["id"])
+      end
+    end
   end
 
   def generate_category_pages

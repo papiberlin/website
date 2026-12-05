@@ -7,6 +7,11 @@ de:
       Vätern* zu treffen oder auszutauschen? Oder hast du Fragen und benötigst Hilfe? Dann bist
       du genau richtig bei uns.
     more: Mehr über uns
+    resources_before: "Außerdem sammeln wir nützliche Links für Familien – inzwischen schon "
+    resources_link: "%{count} Eltern-Ressourcen"
+    resources_after: "."
+    resources_title: Eltern-Ressourcen entdecken
+    resources_all: Alle Kategorien ansehen
   nav:
     start: Start
     parenting_resources: Eltern Ressourcen
@@ -23,7 +28,7 @@ de:
     fathers: Väter*?
     fathers_text: Uns ist Inklusion wichtig. Jede*r Mensch mit Vaterrolle ist willkommen.
   posts:
-    all: Alle Beiträge
+    all: Im Blog stöbern
     newer: Neuer
     older: Älter
     previous_page: Vorherige Seite

@@ -2,7 +2,12 @@
 ================================================== -->
 <section class="intro-block">
     <h1>Papi Berlin</h1>
-    <p>{{ "home.lead" | t }}</p>
+    {%- assign resources_count = site.data.resources | size -%}
+    {%- assign resources_count_option = "count: " | append: resources_count %}
+    <p>
+        {{ "home.lead" | t }}
+        {{ "home.resources_before" | t }}<a class="intro-block-link" href="{{ "/resourcen/" | in_locale | relative_url }}">{{ "home.resources_link" | t: resources_count_option }}</a>{{ "home.resources_after" | t }}
+    </p>
     <a href="{{ "/about/" | in_locale | relative_url }}" class="intro-block-more">{{ "home.more" | t }}</a>
 </section>
 
@@ -21,6 +26,10 @@
     </div>
 
 </section>
+
+<!-- Parenting resource categories
+================================================== -->
+{% render "resource_chips", site: site %}
 
 <!-- Posts Index
 ================================================== -->

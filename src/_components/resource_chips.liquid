@@ -1,0 +1,31 @@
+{%- comment -%}
+  A row of chips linking to a curated set of parenting resource categories
+  (the ones with `home_position` in _data/resource_categories.yaml, in that
+  order), followed by a link to all resources on its own line. The chips wrap
+  on wide screens and become a single swipeable row on phones.
+  `category.count` is set by plugins/builders/resource_categories.rb.
+{%- endcomment -%}
+{%- assign title_key = "title_" | append: site.locale -%}
+{%- assign short_title_key = "short_title_" | append: site.locale -%}
+{%- assign categories = site.data.resource_categories | where_exp: "category", "category.home_position" | sort: "home_position" -%}
+{%- assign resources_url = "/resourcen/" | in_locale | relative_url -%}
+<section class="resource-chips" aria-labelledby="resource-chips-title">
+    <div class="section-title">
+        <h2 id="resource-chips-title"><span>{{ "home.resources_title" | t }}</span></h2>
+    </div>
+
+    <ul class="resource-chips-list">
+        {%- for category in categories %}
+        {%- assign category_url = "/resourcen/" | append: category.id | append: "/" %}
+        <li>
+            <a class="resource-chip" href="{{ category_url | in_locale | relative_url }}">
+                <i class="fa {{ category.icon }}" aria-hidden="true"></i>
+                <span>{{ category[short_title_key] | default: category[title_key] }}</span>
+                <span class="resource-chip-count">{{ category.count }}<span class="sr-only"> {% if category.count == 1 %}{{ "resources.link" | t }}{% else %}{{ "resources.links" | t }}{% endif %}</span></span>
+            </a>
+        </li>
+        {%- endfor %}
+    </ul>
+
+    <a class="resource-chip resource-chip--all" href="{{ resources_url }}">{{ "home.resources_all" | t }}</a>
+</section>

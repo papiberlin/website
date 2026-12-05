@@ -59,6 +59,21 @@ samp {
   -webkit-hyphens: manual;
 }
 
+/* Round logo left of "Papi Berlin" in the top menu. The alt text is empty
+   because the link text right next to it already says "Papi Berlin". */
+.mediumnavigation .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.mediumnavigation .navbar-brand img.navbar-brand-logo {
+  width: 36px;
+  height: 36px;
+  margin: 0;
+  border-radius: 50%;
+}
+
 .nav-lang-active {
   cursor: default;
 }
@@ -79,6 +94,23 @@ samp {
    single word (or emoji) dangling on its own line on narrow screens. */
 h2.card-title {
   text-wrap: balance;
+}
+
+/* Post cards (_components/postbox.liquid): the title link is stretched over the
+   whole card, so a click on the summary text (or anywhere else) opens the post.
+   Hovering the card therefore also triggers the title's hover colour. The
+   author link stays clickable on top of it. */
+.listrecent h2.card-title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.listrecent span.post-name a,
+.listrecent span.post-read-more a {
+  position: relative;
+  z-index: 2;
 }
 
 .slack-cta {
@@ -352,6 +384,102 @@ h2.card-title {
   }
 }
 
+/* Resource category chips on the start page (_components/resource_chips.liquid).
+   They wrap on wide screens if needed; on phones they become one row that scrolls
+   sideways, bleeding into the container padding, with a fade on the right as a
+   hint that there is more. */
+.resource-chips {
+  margin-bottom: 2rem;
+}
+
+.resource-chips-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resource-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.5rem 0.4rem 0.9rem;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 999px;
+  background: #fff;
+  color: #111;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+  transition: background-color 0.15s, border-color 0.15s;
+
+  &:hover,
+  &:focus-visible {
+    background: #fff100;
+    border-color: #111;
+    color: #111;
+    text-decoration: none;
+  }
+
+  & .fa {
+    width: 1.1em;
+    text-align: center;
+  }
+}
+
+.resource-chip-count {
+  min-width: 1.75rem;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  background: #fff100;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.resource-chip:hover .resource-chip-count,
+.resource-chip:focus-visible .resource-chip-count {
+  background: #fff;
+}
+
+.resource-chip--all {
+  margin-top: 0.75rem;
+  padding-right: 0.9rem;
+  background: #111;
+  border-color: #111;
+  color: #fff;
+
+  &::after {
+    content: "→";
+  }
+}
+
+@media (max-width: 575px) {
+  .resource-chips-list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin: 0 -15px;
+    padding: 0.25rem 15px 0.75rem;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: 15px;
+    scrollbar-width: none;
+    mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+
+    & li {
+      scroll-snap-align: start;
+    }
+  }
+
+  .resource-chip--all {
+    margin-top: 0.25rem;
+  }
+}
+
 /* Section headings inside a page or post (e.g. on the about page and the
    Slack page) use the same small uppercase look as "Alle Beiträge" on the
    start page. */
@@ -574,6 +702,7 @@ h2.card-title {
    buttons can switch them off easily. */
 .article-post :where(a:not(.btn, .tile-card--link)),
 .intro-block-more,
+.intro-block-link,
 .back-link,
 .tile-card-more {
   color: inherit;
@@ -589,6 +718,7 @@ h2.card-title {
 }
 
 .intro-block-more,
+.intro-block-link,
 .back-link {
   color: #111;
 }
@@ -597,6 +727,8 @@ h2.card-title {
 .article-post :where(a:not(.btn, .tile-card--link)):focus-visible,
 .intro-block-more:hover,
 .intro-block-more:focus-visible,
+.intro-block-link:hover,
+.intro-block-link:focus-visible,
 .back-link:hover,
 .back-link:focus-visible,
 .tile-card--link:hover .tile-card-more,
@@ -645,8 +777,10 @@ h2.card-title {
   a:hover,
   .article-post :where(a:not(.btn, .tile-card--link)),
   .intro-block-more,
+  .intro-block-link,
   .back-link,
   .tile-card-more,
+  .resource-chip,
   .article-post a.tile-card--link,
   .resource-card {
     transition: none;

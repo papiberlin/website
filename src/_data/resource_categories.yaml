@@ -1,3 +1,5 @@
+# home_position: categories with this field are shown as chips on the start
+# page (_components/resource_chips.liquid), in this order. Keep it to ~8.
 - id: birthdays
   icon: fa-birthday-cake
   title_de: Geburtstage
@@ -5,6 +7,7 @@
   title_en: Birthdays
   description_en: Resources related to birthdays.
 - id: learning
+  home_position: 2
   icon: fa-graduation-cap
   title_de: Lernen
   description_de: Alles rund um das riesige Thema Lernen und Bildung
@@ -23,22 +26,31 @@
   title_en: Shopping Advice
   description_en: Which bike? Which product? Here's a small overview with pages to help you with your choices.
 - id: media
+  home_position: 4
   icon: fa-television
   title_de: Medien (TV, Streaming, Hörspiele, Musik...)
+  short_title_de: Medien
   description_de: Alles rund um das Thema Medien. Wie oft? Was? Wann? Wieso?
   title_en: Media (TV, Streaming, Audio Dramas, Music...)
+  short_title_en: Media
   description_en: Everything to do with media. How often? What? When? Why?
 - id: podcast
+  home_position: 1
   icon: fa-headphones
   title_de: Podcasts (Eltern)
+  short_title_de: Eltern-Podcasts
   description_de: Eltern-Podcasts, die perfekte Begleitung beim Abwasch, Aufräumen, Wäsche zusammenlegen.
   title_en: Podcasts (Parents)
+  short_title_en: Parent Podcasts
   description_en: Parenting podcasts, the perfect companion for washing dishes, cleaning up, folding laundry.
 - id: podcast-kids
+  home_position: 6
   icon: fa-microphone
   title_de: Podcasts (Kinder)
+  short_title_de: Kinder-Podcasts
   description_de: Auch für Kinder gibt es zum Glück jede Menge toller altersgerechter Podcasts.
   title_en: Podcasts (Kids)
+  short_title_en: Kids' Podcasts
   description_en: Fortunately, there are plenty of great age-appropriate podcasts for kids.
 - id: vacation
   icon: fa-suitcase
@@ -47,6 +59,7 @@
   title_en: Vacation
   description_en: Vacation, the most beautiful time of the year. To make it really work, here are some useful websites.
 - id: reading
+  home_position: 3
   icon: fa-book
   title_de: Lesen
   description_de: Alles rund um Bücher und Zeitschriften. Zum Vorlesen, zum vorlesen lassen, zum genießen auf der Couch.
@@ -59,24 +72,31 @@
   title_en: Board Games
   description_en: Board games are a great pastime with the kids. The market for them is correspondingly large.
 - id: events
+  home_position: 8
   icon: fa-calendar
   title_de: Veranstaltungstipps
+  short_title_de: Veranstaltungen
   description_de: In Berlin gibt es sehr viele tolle Veranstaltungen für Familien. Nur was passiert wo? Hier gibt es nützliche Links dazu.
   title_en: Event Tips
+  short_title_en: Events
   description_en: Berlin offers many great events for families. But what happens where? Here are some useful links.
 - id: apps
   icon: fa-mobile
   title_de: Apps und Webseiten
+  short_title_de: Apps
   description_de: Digitale Begleiter, die das Familienleben bereichern
   title_en: Apps and Websites
+  short_title_en: Apps
   description_en: Digital companions that enrich family life.
 - id: berlin
+  home_position: 7
   icon: fa-map-marker
   title_de: Berlin
   description_de: "Alle Ressourcen mit Berlin-Bezug an einem Ort: Orte, Angebote, Apps und Infos speziell für Familien in Berlin."
   title_en: Berlin
   description_en: "All Berlin-related resources in one place: places, services, apps and info specifically for families in Berlin."
 - id: school
+  home_position: 5
   icon: fa-pencil
   title_de: Schule
   description_de: Das deutsche Schulsystem ist leider relativ komplex, hier sind ein paar nützliche Links.

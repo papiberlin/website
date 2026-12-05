@@ -7,6 +7,11 @@ en:
       with other fathers*? Or do you have questions and need help? Then you've come to the right
       place.
     more: More about us
+    resources_before: "We also collect useful links for families – "
+    resources_link: "%{count} parenting resources"
+    resources_after: " so far."
+    resources_title: Explore parenting resources
+    resources_all: See all categories
   nav:
     start: Start
     parenting_resources: Parenting Resources
@@ -23,7 +28,7 @@ en:
     fathers: Fathers*?
     fathers_text: Inclusion is important to us. Everyone with a father role is welcome.
   posts:
-    all: All blogposts
+    all: Browse our blog
     newer: Newer
     older: Older
     previous_page: Previous page
