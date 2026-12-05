@@ -26,6 +26,39 @@
   top: 17px;
 }
 
+/* Long German compound words (e.g. "Weihnachtswünsche") are wider than a
+   phone screen at heading sizes and cause horizontal scrolling. Let the
+   browser hyphenate them using the document's `lang`, only break words with
+   at least 6 characters (and 3 on each side of the break), and fall back to
+   a hard break when no hyphenation point fits. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.article-post,
+.card-text {
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphenate-limit-chars: 6 3 3;
+  overflow-wrap: break-word;
+}
+
+.article-post p,
+.article-post li {
+  text-wrap: pretty;
+}
+
+/* Never hyphenate code or other literal text. */
+code,
+pre,
+kbd,
+samp {
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
 .nav-lang-active {
   cursor: default;
 }
