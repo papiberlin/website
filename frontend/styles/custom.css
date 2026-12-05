@@ -241,25 +241,34 @@ h2.card-title {
 /* Small logo/avatar next to a list entry in a post, e.g. a YouTube channel.
    Tag the image paragraph with `{: .channel-logo}` in markdown. On narrow
    screens the logo sits above the text, on wider ones the text flows next to
-   it. */
-.article-post .channel-logo img {
+   it. `{: .product-image}` works the same way with a larger image, e.g. for
+   product recommendations. */
+.article-post .channel-logo img,
+.article-post .product-image img {
   width: 120px;
   height: auto;
   border-radius: 4px;
 }
 
+.article-post .product-image img {
+  width: 200px;
+}
+
 @media (min-width: 576px) {
-  .article-post .channel-logo {
+  .article-post .channel-logo,
+  .article-post .product-image {
     float: left;
     margin: 0.3rem 1.5rem 2rem 0;
   }
 
-  .article-post .channel-logo img {
+  .article-post .channel-logo img,
+  .article-post .product-image img {
     margin-bottom: 0;
   }
 
   /* Start every entry below the previous logo, even if its text is short. */
-  .article-post :has(+ .channel-logo) {
+  .article-post :has(+ .channel-logo),
+  .article-post :has(+ .product-image) {
     clear: both;
   }
 }

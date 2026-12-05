@@ -21,6 +21,9 @@
 - id: course
   title_de: Kurs
   title_en: Course
+- id: everyday-life
+  title_de: Alltag
+  title_en: Everyday Life
 - id: games
   title_de: Games
   title_en: Games
@@ -51,6 +54,9 @@
 - id: school
   title_de: Schule
   title_en: School
+- id: time
+  title_de: Zeit
+  title_en: Time
 - id: tv-shows
   title_de: TV-Sendungen
   title_en: TV Shows
