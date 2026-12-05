@@ -340,6 +340,14 @@
   categories: ["reading", "berlin"]
   lang: ["de"]
 
+- title_de: Mouse & Bear Books
+  description_de: Familienbuchhandlung in Friedrichshain mit deutschen und englischen Kinder- und Jugendbüchern, Lesekreisen und Veranstaltungen. Berliner Kinderbuchhandlung des Jahres 2025.
+  title_en: Mouse & Bear Books
+  description_en: Family bookshop in Friedrichshain with German and English books for children and young adults, book clubs and events. Berlin's children's bookshop of the year 2025.
+  url: https://mouseandbear.de/
+  categories: ["reading", "berlin"]
+  lang: ["de", "en"]
+
 - title_de: Polylino
   description_de: Eine Plattform für digitale Bilderbuchgeschichten in verschiedenen Sprachen für Kinder. Enthalten in deiner Bibliotheksmitgliedschaft.
   title_en: Polylino
